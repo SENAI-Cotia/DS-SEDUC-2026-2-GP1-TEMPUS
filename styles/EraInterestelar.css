@@ -9,6 +9,7 @@ body {
     color: #e6e3ff;
 }
 
+
 .opcoes {
     text-align: right;
     padding-top: 30px;
@@ -19,7 +20,7 @@ body {
     color: #e6e3ff;
     text-decoration: none;
     padding: 10px;
-    padding-right: 10px;
+    
 }
 
 .opcoes a:hover {
@@ -27,6 +28,7 @@ body {
     border-radius: 20px;
     color: #9575ff;
 }
+
 
 h1 {
     color: #e6e3ff;
@@ -58,21 +60,13 @@ h5 {
     line-height: 1.5;
 }
 
-img {
-    margin: auto;
-    margin-top: 20px;
-    margin-right: 60px;
-    float: right;
-    width: 330px;
-}
 
 button {
     background-color: #0c0b24;
     border: 2px solid #9575ff;
-    padding: 5px;
-    padding-left: 30px;
-    padding-right: 30px;
+    padding: 5px 30px;
     text-align: center;
+    cursor: pointer;
 }
 
 .botoes {
@@ -86,31 +80,33 @@ button {
     color: #e6e3ff;
 }
 
-.btn2 {
-    margin-left: 10px;
-}
-
-.btn3 {
+.btn2, .btn3 {
     margin-left: 10px;
 }
 
 .botoes-meio button {
     margin-bottom: 20px;
     border-radius: 10px;
-    padding: 10px;
-    padding-left: 20px;
-    padding-right: 20px;
-}
-
-.btn5 {
-    background-color: #9575ff;
-    color: #0c0b24;
+    padding: 10px 20px;
 }
 
 .btn4 {
     border-color: #9575ff;
     color: #9995b5;
     margin-right: 10px;
+}
+
+.btn5 {
+    background-color: #8c85b9;
+    color: #0c0b24;
+}
+
+.btn5:disabled {
+    cursor: not-allowed;
+}
+
+.botoes-meio a {
+    text-decoration: none;
 }
 
 .botao-baixo button {
@@ -120,13 +116,7 @@ button {
     color: #0c0b24;
 }
 
-/* LINHA DO TEMPO */
 
-:root {
-    --bg: #0c0b24;
-    --ink: #e6e3ff;
-    --blue: #9575ff;
-}
 
 .linhabolinhaempo {
     position: relative;
@@ -134,7 +124,7 @@ button {
     justify-content: space-between;
 
     padding: 24px 32px;
-    background: var(--bg);
+    background-color: #0c0b24;
     overflow-x: auto;
 }
 
@@ -145,7 +135,7 @@ button {
     left: 56px;
     right: 56px;
     height: 2px;
-    background: #77738c;
+    background-color: #77738c;
 }
 
 .item {
@@ -158,24 +148,22 @@ button {
     text-align: center;
 
     text-decoration: none;
-    color: inherit;
-    cursor: pointer;
+    color: #e6e3ff;
 }
 
 .bolinha {
     width: 22px;
     height: 22px;
-    box-sizing: border-box;
-    border: 3px solid var(--ink);
+    border: 3px solid #e6e3ff;
     border-radius: 50%;
-    background: var(--bg);
+    background-color: #0c0b24;
     margin-bottom: 6px;
-    transition: 0.3s;
+
 }
 
 .item strong {
     font-size: 15px;
-    color: var(--ink);
+    color: #e6e3ff;
 }
 
 .item small {
@@ -183,26 +171,8 @@ button {
     color: #9995b5;
 }
 
-/* EFEITO AO PASSAR O MOUSE */
-
-.linhabolinhaempo .item:hover .bolinha {
-    background-color: var(--blue);
-    border-color: var(--blue);
-    transform: scale(1.2);
-}
-
-/* ÉPOCA ATUAL */
 
 .item.ativo .bolinha {
-    background: var(--blue);
-    border-color: var(--blue);
-}
-
-.btn5 {
-    background-color: #9995b5;
-    color: #0c0b24;
-}
-
-.botoes-meio a {
-    text-decoration: none;
+    background-color: #9575ff;
+    border-color: #9575ff;
 }
