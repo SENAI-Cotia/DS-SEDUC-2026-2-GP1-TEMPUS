@@ -4,7 +4,7 @@
 }
 
 body{
-    background-color: #E8C989;
+    background-color: #361812;
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -15,31 +15,36 @@ body{
 }
 
 .opcoes a{
-    color: #3B250F;
+    color: #F8DFCE;
     text-decoration: none;
     padding: 10px;
     padding-right: 10px;
 }
 
-a:hover{
-    border: 1px solid white;
+.opcoes a:hover{
+    border: 1px solid #F96B3D;
     border-radius: 20px;
-    color: white;
+    color: #F96B3D;
+}
+
+a{
+    text-decoration: none;
 }
 
 h1{
-    color: #3B250F;
+    color: #F8DFCE;
     /* deixar a data maior  */
     font-family: 'Poppins', sans-serif;
-    font-size-adjust: 2;}
+    font-size-adjust: 2;
+}
 
 h3{
     font-size-adjust: 1;
-    color: #206E89;
+    color: #F96B3D;
 }
 
 h5{
-    color: #9E8554;
+    color: #C7AD9D;
     padding: 5px;
     padding-bottom: 20px;
 }
@@ -49,21 +54,21 @@ h5{
     margin-left: 60px;
 
     text-align: left;
-    color: #3B250F;
+    color: #F8DFCE;
     float: left;
 }
 
 img{
     margin: auto;
-    margin-top: 20px;
+    margin-top: 95px;
     margin-right: 60px;
     float: right;
     width: 330px;
 }
 
 button{
-    background-color: #E8C989;
-    border: 2px solid #206E89;
+    background-color: #361812;
+    border: 2px solid #F96B3D;
     
     padding: 5px;
     padding-left: 30px;
@@ -79,7 +84,7 @@ button{
 .botoes-cima button{
     margin-bottom: 20px;
     border-radius: 20px;
-    color: #3B250F;
+    color: #F8DFCE;
 }
 
 .btn2{
@@ -100,12 +105,13 @@ button{
 }
 
 .btn5{
-    color: black;
+    background-color: #F96B3D;
+    color: #361812;
 }
 
 .btn4{
-    border-color: #206f898a;
-    color: #B2955D;
+    border-color: #f96b3d8a;
+    color: #F8DFCE;
     margin-right: 10px;
 
 }
@@ -113,8 +119,9 @@ button{
 .botao-baixo button{
     padding: 10px;
     border-radius: 10px;
-    background-color: #206E89;
-    color: white;
+    background-color: #361812;
+    border: 2px solid #F96B3D;
+    color: #F8DFCE;
 }
 
 /* Auxílio de IA (Claude) para criação e Chat GPT para me ajudar a contextualizr cada código (inicialmente 
@@ -126,11 +133,11 @@ não consegui fazer as bolinhas semelhantes ao figma*/
 /* usado para evitar problemas e declarar as variáveis de cor (--) */
 :root {
     /* cor de fundo */
-    --bg: #e8c98a;
+    --bg: #361812;
     /* cor principal (texto e borda) */
-    --ink: #2b1d0e;
+    --ink: #F8DFCE;
     /* tópico ativo */
-    --blue: #1f6f9a;
+    --blue: #F96B3D;
 }
 
 
@@ -160,7 +167,7 @@ não consegui fazer as bolinhas semelhantes ao figma*/
     left: 56px;
     right: 56px;
     height: 2px;
-    background: #2b1d0e4d;
+    background: #f8dfce4d;
 }
 
 .item {
@@ -195,7 +202,7 @@ não consegui fazer as bolinhas semelhantes ao figma*/
 
 .item small {
     font-size: 12px;
-    color: #2b1d0e73;
+    color: #f8dfce73;
 }
 
 /* círculo colorido (item ativo) */
