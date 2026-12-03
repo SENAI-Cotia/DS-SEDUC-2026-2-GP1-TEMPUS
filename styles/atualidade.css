@@ -1,3 +1,251 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body{
-    color: red
+    background-color: #F7F7F5;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.opcoes{
+    text-align: right;
+    padding-top: 30px;
+    padding-right: 60px;
+}
+
+.opcoes a{
+    color: #1E1E1E;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    transition: 0.2s;
+}
+
+.opcoes a:hover{
+    border-color: #236BFF;
+    color: #236BFF;
+}
+
+.principal{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    gap: 40px;
+}
+
+.coluna-esquerda{
+    max-width: 620px;
+}
+
+h1{
+    color: #1E1E1E;
+    /* deixar a data maior  */
+    font-family: 'Poppins', sans-serif;
+    font-size: 96px;
+    font-weight: 800;
+    line-height: 1;
+    display: inline-block;
+    border-bottom: 3px solid #236BFF;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+h3{
+    font-size: 32px;
+    color: #236BFF;
+    margin-bottom: 8px;
+}
+
+h5{
+    color: #666666;
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.conteudo{
+    text-align: left;
+    color: #1E1E1E;
+}
+
+.conteudo p{
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 35px;
+    color: #333333;
+}
+
+.coluna-direita img{
+    width: 330px;
+    max-width: 100%;
+    display: block;
+}
+
+.botoes{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.botoes-cima button,
+.btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: 1.5px solid #236BFF;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.botoes-cima{
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.botoes-cima button{
+    border-radius: 20px;
+    padding: 8px 22px;
+    color: #333333;
+}
+
+.botoes-meio{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.botoes-meio .btn{
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: bold;
+}
+
+.btn4{
+    color: #1E1E1E;
+}
+
+.btn5{
+    background-color: #236BFF;
+    color: #FFFFFF;
+}
+
+.botao-baixo{
+    display: flex;
+}
+
+.botao-baixo .btn6{
+    border-radius: 8px;
+    padding: 12px 24px;
+    background-color: transparent;
+    color: #1E1E1E;
+    font-weight: bold;
+}
+
+.botoes-cima button:hover,
+.btn:hover{
+    opacity: 0.85;
+}
+
+/* Auxílio de IA (Claude) para criação e Chat GPT para me ajudar a contextualizr cada código (inicialmente 
+usei o hr e fiz alguns blocos com a borda em 100%, mas mesmo com o float, 
+não consegui fazer as bolinhas semelhantes ao figma*/
+
+/* !!!!!EXPLICAÇÃO ACIMA DO COMANDO!!!!! */
+
+/* usado para evitar problemas e declarar as variáveis de cor (--) */
+:root {
+    /* cor de fundo */
+    --bg: #F7F7F5;
+    /* cor principal (texto e borda) */
+    --ink: #1E1E1E;
+    /* tópico ativo */
+    --blue: #236BFF;
+}
+
+
+.linhabolinhaempo {
+    /* é relativa porque podemos posicionar qualquer elemento a partir dele */
+    position: relative;
+    /* o flex ajuda a organizar horizontalmente */
+    display: flex;
+    /* ele ajuda a espaçar e distribuir e adicionar cada ano no espaço que foi determinado */
+    justify-content: space-between;
+
+    padding: 24px 60px;
+    /* o var chama a variavel no root (até onde eu consegui entender)*/
+    background: var(--bg);
+    border-top: 1px solid #1E1E1E26;
+    /* esse daiqui serve para fazer os tópicos continuarem na horizontal mesmo que não caibam na tela (aparece um botãozinho p/ arrastar) */
+    overflow-x: auto;
+    width: 100%;
+}
+
+/* a linha horizontal */
+/* o before serve p/ deixar na horizontal sem precisar de um hr */
+.linhabolinhaempo::before {
+    /* elemento visual (texto) */
+    content: "";
+    /* o absolute serve para ele ficar exatamente no lugar escolhido, e o top, left e os demais ajudam a posicionar */
+    position: absolute;
+    top: 35px;             
+    left: 110px;
+    right: 110px;
+    height: 1.5px;
+    background: #1E1E1E33;
+}
+
+.item {
+    /* fica e manatém acima da linha */
+    position: relative;     
+    display: flex;
+    /* o colum (coluna) deixa os elementos um abaxio do outro*/
+    flex-direction: column;
+    align-items: center;
+    /* gap: definição de espaço */
+    gap: 4px;
+    min-width: 100px;
+    text-align: center;
+}
+
+.bolinha { 
+    width: 22px;
+    height: 22px;
+    /* inclui a borda como parte do tamanho geral */
+    box-sizing: border-box;
+    border: 2.5px solid var(--ink);
+    border-radius: 50%;
+    /* esconde a linha atrás do círculo */
+    background: var(--bg);  
+    margin-bottom: 6px;
+}
+
+.item strong {
+    font-size: 14px;
+    color: var(--ink);
+}
+
+.item small {
+    font-size: 11px;
+    color: #666666;
+}
+
+/* círculo colorido (item ativo) */
+.item.ativo .bolinha {
+    background: var(--blue);
+    border-color: var(--blue);
 }
