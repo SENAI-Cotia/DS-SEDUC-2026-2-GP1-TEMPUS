@@ -8,24 +8,198 @@ body{
     font-family: Arial, Helvetica, sans-serif;
 }
 
-h1{
-    color: #3B250F;
+.opcoes{
+    text-align: right;
+    padding-top: 30px;
+    padding-right: 50px;
 }
 
+.opcoes a{
+    color: #3B250F;
+    text-decoration: none;
+    padding: 10px;
+    padding-right: 10px;
+}
+
+a:hover{
+    border: 1px solid white;
+    border-radius: 20px;
+    color: white;
+}
+
+h1{
+    color: #3B250F;
+    /* deixar a data maior  */
+    font-family: 'Poppins', sans-serif;
+    font-size-adjust: 2;}
+
 h3{
+    font-size-adjust: 1;
     color: #206E89;
 }
 
 h5{
     color: #9E8554;
+    padding: 5px;
+    padding-bottom: 20px;
 }
 
-p{
+.conteudo{
+    margin-top: 30px;
+    margin-left: 60px;
+
     text-align: left;
     color: #3B250F;
+    float: left;
 }
 
 img{
+    margin: auto;
+    margin-top: 20px;
+    margin-right: 60px;
     float: right;
-    width: 300px;
+    width: 330px;
+}
+
+button{
+    background-color: #E8C989;
+    border: 2px solid #206E89;
+    
+    padding: 5px;
+    padding-left: 30px;
+    padding-right: 30px;
+    text-align: center;
+    
+}
+.botoes{
+    margin-top: 400px;
+    margin-left: 60px;
+}
+
+.botoes-cima button{
+    margin-bottom: 20px;
+    border-radius: 20px;
+    color: #3B250F;
+}
+
+.btn2{
+    margin-left: 10px;
+}
+
+.btn3{
+    margin-left: 10px;
+}
+
+.botoes-meio button{
+    
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.btn5{
+    color: black;
+}
+
+.btn4{
+    border-color: #206f898a;
+    color: #B2955D;
+    margin-right: 10px;
+
+}
+
+.botao-baixo button{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #206E89;
+    color: white;
+}
+
+/* Auxílio de IA (Claude) para criação e Chat GPT para me ajudar a contextualizr cada código (inicialmente 
+usei o hr e fiz alguns blocos com a borda em 100%, mas mesmo com o float, 
+não consegui fazer as bolinhas semelhantes ao figma*/
+
+/* !!!!!EXPLICAÇÃO ACIMA DO COMANDO!!!!! */
+
+/* usado para evitar problemas e declarar as variáveis de cor (--) */
+:root {
+    /* cor de fundo */
+    --bg: #e8c98a;
+    /* cor principal (texto e borda) */
+    --ink: #2b1d0e;
+    /* tópico ativo */
+    --blue: #1f6f9a;
+}
+
+
+.linhabolinhaempo {
+    /* é relativa porque podemos posicionar qualquer elemento a partir dele */
+    position: relative;
+    /* o flex ajuda a organizar horizontalmente */
+    display: flex;
+    /* ele ajuda a espaçar e distribuir e adicionar cada ano no espaço que foi determinado */
+    justify-content: space-between;
+
+    padding: 24px 32px;
+    /* o var chama a variavel no root (até onde eu consegui entender)*/
+    background: var(--bg);
+    /* esse daiqui serve para fazer os tópicos continuarem na horizontal mesmo que não caibam na tela (aparece um botãozinho p/ arrastar) */
+    overflow-x: auto;
+}
+
+/* a linha horizontal */
+/* o before serve p/ deixar na horizontal sem precisar de um hr */
+.linhabolinhaempo::before {
+    /* elemento visual (texto) */
+    content: "";
+    /* o absolute serve para ele ficar exatamente no lugar escolhido, e o top, left e os demais ajudam a posicionar */
+    position: absolute;
+    top: 36px;             
+    left: 56px;
+    right: 56px;
+    height: 2px;
+    background: #2b1d0e4d;
+}
+
+.item {
+    /* fica e manatém acima da linha */
+    position: relative;     
+    display: flex;
+    /* o colum (coluna) deixa os elementos um abaxio do outro*/
+    flex-direction: column;
+    align-items: center;
+    /* gap: definição de espaço */
+    gap: 4px;
+    min-width: 100px;
+    text-align: center;
+}
+
+.bolinha { 
+    width: 22px;
+    height: 22px;
+    /* inclui a borda como parte do tamanho geral */
+    box-sizing: border-box;
+    border: 3px solid var(--ink);
+    border-radius: 50%;
+    /* esconde a linha atrás do círculo */
+    background: var(--bg);  
+    margin-bottom: 6px;
+}
+
+.item strong {
+    font-size: 15px;
+    color: var(--ink);
+}
+
+.item small {
+    font-size: 12px;
+    color: #2b1d0e73;
+}
+
+/* círculo colorido (item ativo) */
+.item.ativo .bolinha {
+    background: var(--blue);
+    border-color: var(--blue);
 }
