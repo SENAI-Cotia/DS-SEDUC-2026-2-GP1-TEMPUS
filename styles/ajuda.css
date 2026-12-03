@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #861039;
+    color: #fff0d9;
+}
+
+/* Cabeçalho */
+
+header {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #a01848, #700d32);
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 17px;
+    color: #fff0d9;
+}
+
+/* Conteúdo principal */
+
+main {
+    max-width: 1050px;
+    margin: auto;
+    padding: 45px 25px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* Categorias */
+
+.categorias {
+    margin-bottom: 65px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background-color: #fff0d9;
+    color: #861039;
+    padding: 28px 12px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background-color: #f5c64b;
+    transform: translateY(-5px);
+}
+
+/* Dúvidas frequentes */
+
+.faq {
+    margin-bottom: 65px;
+}
+
+details {
+    border-bottom: 1px solid #c27a91;
+    padding: 20px 0;
+}
+
+summary {
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+summary::after {
+    content: "+";
+    color: #f5c64b;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+details[open] summary::after {
+    content: "−";
+}
+
+details p {
+    padding-top: 15px;
+    line-height: 1.7;
+    color: #f5dce5;
+    font-size: 15px;
+}
+
+/* Área de contato */
+
+.contato {
+    background: linear-gradient(135deg, #700d32, #a01848);
+    padding: 45px 25px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #c27a91;
+}
+
+.contato h2 {
+    color: #fff0d9;
+}
+
+.contato p {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.contato a {
+    display: inline-block;
+    background-color: #f5c64b;
+    color: #700d32;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contato a:hover {
+    background-color: #fff0d9;
+}
+
+
+/* Responsividade */
+
+@media (max-width: 700px) {
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    summary {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 400px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
