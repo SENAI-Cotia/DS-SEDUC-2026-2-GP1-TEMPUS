@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+body {
+    color: red
+=======
 *{
     margin: 0;
     padding: 0;
@@ -128,4 +132,5 @@ h4 a:hover{
 .entrar-final h1{
     padding: 5px;
     color: #640D14;
+>>>>>>> e1a0e8e7cb5a14b38b23b98d0d62d07b1c1b55e3
 }
