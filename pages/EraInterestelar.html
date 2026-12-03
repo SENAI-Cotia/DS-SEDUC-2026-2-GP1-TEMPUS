@@ -3,29 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../styles/EraInterestelar.css">
+
     <title>Era Interestelar</title>
+
+    <link rel="stylesheet" href="/styles/EraInterestelar.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
 </head>
 <body>
 
-    <header>
-        <h1>Era Interestelar</h1>
-    </header>
-
-    <nav>
+    <div class="opcoes">
         <a href="#">Início</a>
         <a href="#">Pacotes</a>
         <a href="#">Ajuda</a>
         <a href="#">Sobre nós</a>
-    </nav>
+    </div>
 
-    <section class="conteudo">
+    <div class="conteudo">
 
-        <h2>5000</h2>
+        <h1><strong>5000</strong></h1>
 
-        <h3>Era Interestelar</h3>
+        <h3><strong>Era Interestelar</strong></h3>
 
-        <p class="subtitulo">Além do Sistema Solar</p>
+        <h5>Além do Sistema Solar</h5>
 
         <p>
             A humanidade se espalha por dezenas de sistemas estelares.
@@ -33,64 +36,81 @@
             a anos-luz de distância.
         </p>
 
-        <div class="categorias">
-            <span>Naves-geração</span>
-            <span>Colônias estelares</span>
-            <span>Comunicação quântica</span>
+    </div>
+
+    <div class="botoes">
+
+        <div class="botoes-cima">
+            <button class="btn1">Naves-geração</button>
+            <button class="btn2">Colônias estelares</button>
+            <button class="btn3">Comunicação quântica</button>
         </div>
 
-        <div class="botoes">
-            <button>Voltar no tempo</button>
-            <button>Avançar no tempo</button>
+        <div class="botoes-meio">
+            <button class="btn4">Voltar no tempo</button>
+
+            <a href="#">
+                <button class="btn5"><strong>Avançar no tempo</strong></button>
+            </a>
         </div>
 
-        <button>Escolher destino</button>
-
-    </section>
-
-    <section class="linha-do-tempo">
-
-        <div>
-            <h4>2560 a.C.</h4>
-            <p>Egito Antigo</p>
+        <div class="botao-baixo">
+            <button class="btn6">Escolher destino</button>
         </div>
 
-        <div>
-            <h4>80 d.C.</h4>
-            <p>Roma Imperial</p>
+    </div>
+
+    <div class="linhabolinhaempo">
+
+        <div class="item">
+            <span class="bolinha"></span>
+            <strong>2560 a.C.</strong>
+            <small>Egito Antigo</small>
         </div>
 
-        <div>
-            <h4>1505</h4>
-            <p>Renascimento</p>
+        <div class="item">
+            <span class="bolinha"></span>
+            <strong>80 d.C.</strong>
+            <small>Roma Imperial</small>
         </div>
 
-        <div>
-            <h4>1850</h4>
-            <p>Revolução Industrial</p>
+        <div class="item">
+            <span class="bolinha"></span>
+            <strong>1505</strong>
+            <small>Renascimento</small>
         </div>
 
-        <div>
-            <h4>2026</h4>
-            <p>Hoje</p>
+        <div class="item">
+            <span class="bolinha"></span>
+            <strong>1850</strong>
+            <small>Revolução Industrial</small>
         </div>
 
-        <div>
-            <h4>2150</h4>
-            <p>Cidades Flutuantes</p>
+        <div class="item today">
+            <span class="bolinha"></span>
+            <strong>2026</strong>
+            <small>Hoje</small>
         </div>
 
-        <div>
-            <h4>2500</h4>
-            <p>Colônias em Marte</p>
+        <div class="item">
+            <span class="bolinha"></span>
+            <strong>2150</strong>
+            <small>Cidades Flutuantes</small>
         </div>
 
-        <div>
-            <h4>5000</h4>
-            <p>Era Interestelar</p>
+        <div class="item">
+            <span class="bolinha"></span>
+            <strong>2500</strong>
+            <small>Colônias em Marte</small>
         </div>
 
-    </section>
+        <div class="item ativo">
+            <span class="bolinha"></span>
+            <strong>5000</strong>
+            <small>Era Interestelar</small>
+        </div>
+
+    </div>
 
 </body>
 </html>
