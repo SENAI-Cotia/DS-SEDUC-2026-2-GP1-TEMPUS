@@ -22,7 +22,7 @@ body {
     padding-right: 10px;
 }
 
-a:hover {
+.opcoes a:hover {
     border: 1px solid #9575ff;
     border-radius: 20px;
     color: #9575ff;
@@ -120,7 +120,7 @@ button {
     color: #0c0b24;
 }
 
-/* linha do tempo */
+/* LINHA DO TEMPO */
 
 :root {
     --bg: #0c0b24;
@@ -156,6 +156,10 @@ button {
     gap: 4px;
     min-width: 100px;
     text-align: center;
+
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
 }
 
 .bolinha {
@@ -166,6 +170,7 @@ button {
     border-radius: 50%;
     background: var(--bg);
     margin-bottom: 6px;
+    transition: 0.3s;
 }
 
 .item strong {
@@ -178,9 +183,26 @@ button {
     color: #9995b5;
 }
 
-/* época atual */
+/* EFEITO AO PASSAR O MOUSE */
+
+.linhabolinhaempo .item:hover .bolinha {
+    background-color: var(--blue);
+    border-color: var(--blue);
+    transform: scale(1.2);
+}
+
+/* ÉPOCA ATUAL */
 
 .item.ativo .bolinha {
     background: var(--blue);
     border-color: var(--blue);
+}
+
+.btn5 {
+    background-color: #9995b5;
+    color: #0c0b24;
+}
+
+.botoes-meio a {
+    text-decoration: none;
 }
