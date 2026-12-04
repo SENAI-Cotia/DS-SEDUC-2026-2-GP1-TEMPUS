@@ -6,9 +6,13 @@
 
 body {
   font-family: "Poppins", sans-serif;
-  color: white;
+  color: #E4D2B5;
   height: 100vh;
-  background: linear-gradient(to bottom right, #6b0f22, #a63a3e, #c8683a);
+  background-color: #1F1C17;
+  background-image: url("../img/imgfundohome.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .topo {
@@ -18,7 +22,7 @@ body {
 
 .menu a {
   display: inline-block;
-  color: white;
+  color: #E4D2B5;
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
@@ -28,11 +32,11 @@ body {
 }
 
 .menu a:hover {
-  border: 2px solid white;
+  border: 2px solid #E4D2B5;
 }
 
 .menu .ativo {
-  border: 2px solid white;
+  border: 2px solid #E4D2B5;
 }
 
 .banner {
@@ -46,12 +50,14 @@ h1 {
   font-size: 64px;
   font-weight: 800;
   line-height: 1.05;
+  color: #E4D2B5;
 }
 
 .conteudo p {
   margin-top: 20px;
   font-size: 16px;
   line-height: 1.5;
+  color: #E4D2B5;
 }
 
 .botoes {
@@ -69,11 +75,11 @@ h1 {
 }
 
 .amarelo {
-  background-color: #f7b93e;
-  color: #6b0f22;
+  background-color: #D3B586;
+  color: #1F1C17;
 }
 
 .contorno {
-  border: 2px solid white;
-  color: white;
+  border: 2px solid #E4D2B5;
+  color: #E4D2B5;
 }
