@@ -1,4 +1,5 @@
 body {
+<<<<<<< HEAD
     background-image: url(blob:https://web.whatsapp.com/78c4f0fd-8368-4b45-be1a-b3ef8cc0d4cd);
     background-color: #14110d;     /* cor parecida com a da imagem, aparece enquanto ela carrega */
     background-repeat: no-repeat;
@@ -12,6 +13,21 @@ body {
     max-width: 900px;            /* largura máxima do conteúdo */
     margin: 0 auto;              /* centraliza na tela */
     padding: 40px 20px;          /* espaço nas bordas */
+=======
+background-image: url('/styles/img/img/fundoajuda.jpg');
+  background-color: #14110d;     /* cor parecida com a da imagem, aparece enquanto ela carrega */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;        /* cobre a tela, cortando só um pouco das bordas */
+  background-attachment: fixed;  /* tamanho da tela, não da página */
+  color: #e8d9b8;              /* texto bege */
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;            /* espaço entre as linhas */
+  max-width: 900px;            /* largura máxima do conteúdo */
+  margin: 0 auto;              /* centraliza na tela */
+  padding: 40px 20px;          /* espaço nas bordas */
+>>>>>>> 3dd93374fd878da73f029217065203ffd9a9759f
 }
 
 .opcoes{
