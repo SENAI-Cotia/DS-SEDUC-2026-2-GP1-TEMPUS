@@ -7,7 +7,7 @@ body {
 }
 
 body{
-    background: radial-gradient(circle, #D3B586, black);
+    background: radial-gradient(circle, #b8936c, black);
 }
 
 .conteudo{
@@ -21,7 +21,7 @@ body{
     max-width: 1000px;
 
     border-radius: 10px;
-    border: 3px solid #D3B586;
+    border: 3px solid #b8936c;
 }
 
 .google{
@@ -44,7 +44,7 @@ body{
 }
 
 .formulario label{
-    color: #D3B586;
+    color: #b8936c;
 }
 
 .formulario input{
@@ -71,13 +71,13 @@ body{
 }
 
 .lembrar label{
-    color: #D3B586;
+    color: #b8936c;
     font-size: 15px;
     padding-left: 5px;
 }
 
 h3{
-    color: #D3B586;
+    color: #b8936c;
 }
 
 h4{
@@ -93,7 +93,7 @@ h4 a{
 }
 
 h4 a:hover{
-    color: #D3B586;
+    color: #b8936c;
 }
 
 .entrar-google{
@@ -125,7 +125,7 @@ h4 a:hover{
     margin-top: 50px;
     margin-left: 300px;
 
-    background-color: #D3B586;
+    background-color: #b8936c;
 }
 
 .entrar-final h1{
