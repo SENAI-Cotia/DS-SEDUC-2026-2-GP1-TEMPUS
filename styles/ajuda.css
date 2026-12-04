@@ -1,0 +1,119 @@
+body {
+    background-image: url(blob:https://web.whatsapp.com/78c4f0fd-8368-4b45-be1a-b3ef8cc0d4cd);
+    background-color: #14110d;     /* cor parecida com a da imagem, aparece enquanto ela carrega */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;        /* cobre a tela, cortando só um pouco das bordas */
+    background-attachment: fixed;  /* tamanho da tela, não da página */
+    color: #e8d9b8;              /* texto bege */
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;            /* espaço entre as linhas */
+    max-width: 900px;            /* largura máxima do conteúdo */
+    margin: 0 auto;              /* centraliza na tela */
+    padding: 40px 20px;          /* espaço nas bordas */
+}
+
+.opcoes{
+    text-align: right;
+    padding-top: 30px;
+    padding-left: 50px;
+}
+
+.opcoes a{
+    color: #F8DFCE;
+    text-decoration: none;
+    padding: 10px;
+    padding-right: 10px;
+}
+
+.opcoes a:hover{
+    border: 1px solid #a8864c;
+    border-radius: 20px;
+    color: #a8864c;
+}
+/* ===== TÍTULOS ===== */
+h1 {
+  font-family: Georgia, serif;
+  font-size: 48px;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  color: #a8864c;              /* dourado */
+  margin-top: 40px;
+}
+
+/* ===== LINHA DOURADA DEBAIXO DO TÍTULO ===== */
+.rule {
+  width: 60px;
+  height: 3px;
+  background-color: #a8864c;
+}
+
+/* ===== ATALHOS NO TOPO ===== */
+.menu-ajuda {
+  list-style: none;       /* tira as bolinhas da lista */
+  padding: 0;
+  display: flex;          /* coloca os itens lado a lado */
+  flex-wrap: wrap;        /* quebra para a linha de baixo se não couber */
+  gap: 10px;              /* espaço entre os botões */
+}
+
+.menu-ajuda a {
+  display: block;
+  background-color: #231c16;   /* marrom */
+  border: 1px solid #4a3922;   /* contorno terra */
+  border-radius: 999px;        /* deixa as pontas redondas */
+  padding: 8px 18px;           /* espaço dentro do botão */
+  color: #e8d9b8;              /* texto bege */
+  text-decoration: none;       /* tira o sublinhado */
+}
+
+.menu-ajuda a:hover {
+  border-color: #a8864c;       /* contorno dourado ao passar o mouse */
+}
+
+/* ===== PERGUNTAS (as caixas que abrem e fecham) ===== */
+details {
+  background-color: #231c16;   /* marrom */
+  border-radius: 10px;         /* cantos arredondados */
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+summary {
+  cursor: pointer;             /* mostra a "mãozinha" ao passar o mouse */
+  font-weight: bold;
+}
+
+/* ===== AVISO EM DESTAQUE ===== */
+.aviso {
+  background-color: #231c16;
+  border-left: 4px solid #a8864c;  /* barra dourada na esquerda */
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* ===== CAIXA DE CONTATO ===== */
+.contact {
+  background-color: #4a3922;   /* terra */
+  border-radius: 10px;
+  padding: 25px;
+  margin-top: 40px;
+}
+
+.contact h2 {
+  color: #e8d9b8;
+  margin-top: 0;
+}
+
+/* ===== BOTÃO ===== */
+.btn {
+  display: inline-block;
+  background-color: #a8864c;
+  color: #0f0f0f;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;       /* tira o sublinhado */
+}
