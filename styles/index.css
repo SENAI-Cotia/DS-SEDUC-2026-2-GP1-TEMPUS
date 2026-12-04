@@ -4,8 +4,9 @@
 }
 
 body{
-    background-color: black;
+    background: radial-gradient(circle, black, #D3B586);
 }
+
 .conteudo{
     align-items: center;
 }
