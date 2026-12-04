@@ -1,17 +1,17 @@
 body {
-background-image: url('/styles/img/img/fundoajuda.jpg');
-  background-color: #14110d;     /* cor parecida com a da imagem, aparece enquanto ela carrega */
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;        /* cobre a tela, cortando só um pouco das bordas */
-  background-attachment: fixed;  /* tamanho da tela, não da página */
-  color: #e8d9b8;              /* texto bege */
-  font-family: Arial, sans-serif;
-  font-size: 18px;
-  line-height: 1.6;            /* espaço entre as linhas */
-  max-width: 900px;            /* largura máxima do conteúdo */
-  margin: 0 auto;              /* centraliza na tela */
-  padding: 40px 20px;          /* espaço nas bordas */
+    background-image: url(blob:https://web.whatsapp.com/78c4f0fd-8368-4b45-be1a-b3ef8cc0d4cd);
+    background-color: #14110d;     /* cor parecida com a da imagem, aparece enquanto ela carrega */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;        /* cobre a tela, cortando só um pouco das bordas */
+    background-attachment: fixed;  /* tamanho da tela, não da página */
+    color: #e8d9b8;              /* texto bege */
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;            /* espaço entre as linhas */
+    max-width: 900px;            /* largura máxima do conteúdo */
+    margin: 0 auto;              /* centraliza na tela */
+    padding: 40px 20px;          /* espaço nas bordas */
 }
 
 .opcoes{
@@ -42,13 +42,6 @@ h2 {
   font-family: Georgia, serif;
   color: #a8864c;              /* dourado */
   margin-top: 40px;
-}
-
-/* ===== LINHA DOURADA DEBAIXO DO TÍTULO ===== */
-.rule {
-  width: 60px;
-  height: 3px;
-  background-color: #a8864c;
 }
 
 /* ===== ATALHOS NO TOPO ===== */
@@ -111,7 +104,6 @@ summary {
   display: block; /* Faz o campo ir para a linha de baixo */
   margin-top: 15px;
   margin-bottom: 5px;
- 
 }
 
 /* Campos de digitar */
@@ -133,6 +125,6 @@ summary {
   color: #0f0f0f;
   padding: 12px 20px;
   border-radius: 8px;
-  text-decoration: none;      /* tira o sublinhado */
-  border: none;                
+  text-decoration: none;
+  border:none;       /* tira o sublinhado */
 }
