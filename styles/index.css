@@ -4,7 +4,7 @@
 }
 
 body{
-    background: radial-gradient(circle, black, #D3B586);
+    background: radial-gradient(circle, black, black, black, #b8936c);
 }
 
 .conteudo{
@@ -16,7 +16,7 @@ img{
     }
 
 h3, h4{
-    color: #D3B586;
+    color: #b8936c;
     font-size: 30px;
     text-align: center;
 }
@@ -26,7 +26,7 @@ h4{
 }
 
 button{
-    background-color: #D3B586;
+    background-color: #b8936c;
     color: black;
     
     font-size: 30px;
