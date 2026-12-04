@@ -7,69 +7,65 @@
 body{
     background-color: #F7F7F5;
     font-family: Arial, Helvetica, sans-serif;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
 }
 
 .opcoes{
     text-align: right;
     padding-top: 30px;
-    padding-right: 60px;
+    padding-right: 50px;
 }
 
 .opcoes a{
     color: #1E1E1E;
     text-decoration: none;
-    padding: 10px 15px;
-    font-weight: bold;
+    padding: 10px;
+    padding-right: 10px;
     border: 1px solid transparent;
     border-radius: 20px;
     transition: 0.2s;
 }
 
 .opcoes a:hover{
-    border-color: #236BFF;
+    border: 1px solid #236BFF;
+    border-radius: 20px;
     color: #236BFF;
 }
 
 .principal{
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 80px;
-    gap: 40px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-top: 30px;
+    margin-left: 60px;
+    margin-right: 60px;
 }
 
 .coluna-esquerda{
-    max-width: 620px;
+    max-width: 650px;
+    width: 100%;
 }
 
 h1{
     color: #1E1E1E;
     /* deixar a data maior  */
     font-family: 'Poppins', sans-serif;
-    font-size: 96px;
+    font-size: 128px;
     font-weight: 800;
-    line-height: 1;
+    line-height: 1.05;
     display: inline-block;
-    border-bottom: 3px solid #236BFF;
-    padding-bottom: 5px;
-    margin-bottom: 15px;
 }
 
 h3{
-    font-size: 32px;
+    font-size: 37px;
     color: #236BFF;
-    margin-bottom: 8px;
+    margin-top: 4px;
 }
 
 h5{
     color: #666666;
-    font-size: 16px;
-    font-weight: normal;
-    margin-bottom: 20px;
+    font-size: 13.5px;
+    padding: 5px;
+    padding-bottom: 20px;
 }
 
 .conteudo{
@@ -79,21 +75,15 @@ h5{
 
 .conteudo p{
     font-size: 16px;
-    line-height: 1.5;
-    margin-bottom: 35px;
-    color: #333333;
-}
-
-.coluna-direita img{
-    width: 330px;
-    max-width: 100%;
-    display: block;
+    line-height: 1.35;
+    margin-bottom: 45px;
+    color: #1E1E1E;
+    max-width: 540px;
 }
 
 .botoes{
     display: flex;
     flex-direction: column;
-    gap: 18px;
 }
 
 .botoes-cima button,
@@ -102,46 +92,51 @@ h5{
     align-items: center;
     justify-content: center;
     background-color: transparent;
-    border: 1.5px solid #236BFF;
-    cursor: pointer;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 14px;
+    border: 2px solid #236BFF;
+    text-align: center;
     text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13.5px;
+    cursor: pointer;
     white-space: nowrap;
     transition: 0.2s;
 }
 
 .botoes-cima{
     display: flex;
-    gap: 12px;
     flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
 }
 
 .botoes-cima button{
+    padding: 5px 30px;
     border-radius: 20px;
-    padding: 8px 22px;
-    color: #333333;
+    color: #1E1E1E;
 }
 
 .botoes-meio{
     display: flex;
-    gap: 15px;
     flex-wrap: wrap;
+    margin-bottom: 20px;
 }
 
 .botoes-meio .btn{
-    border-radius: 8px;
-    padding: 12px 24px;
-    font-weight: bold;
+    border-radius: 10px;
+    padding: 10px 20px;
 }
 
 .btn4{
-    color: #1E1E1E;
+    border-color: #236BFF8A;
+    color: #9CA3AF;
+    margin-right: 10px;
+    font-weight: normal;
 }
 
 .btn5{
-    background-color: #236BFF;
-    color: #FFFFFF;
+    border-color: #236BFF;
+    color: #1E1E1E;
+    font-weight: bold;
 }
 
 .botao-baixo{
@@ -149,11 +144,11 @@ h5{
 }
 
 .botao-baixo .btn6{
-    border-radius: 8px;
-    padding: 12px 24px;
-    background-color: transparent;
-    color: #1E1E1E;
-    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #236BFF;
+    border-color: #236BFF;
+    color: #FFFFFF;
 }
 
 .botoes-cima button:hover,
@@ -186,13 +181,13 @@ não consegui fazer as bolinhas semelhantes ao figma*/
     /* ele ajuda a espaçar e distribuir e adicionar cada ano no espaço que foi determinado */
     justify-content: space-between;
 
-    padding: 24px 60px;
+    padding: 24px 32px;
     /* o var chama a variavel no root (até onde eu consegui entender)*/
     background: var(--bg);
-    border-top: 1px solid #1E1E1E26;
     /* esse daiqui serve para fazer os tópicos continuarem na horizontal mesmo que não caibam na tela (aparece um botãozinho p/ arrastar) */
     overflow-x: auto;
     width: 100%;
+    margin-top: 15px;
 }
 
 /* a linha horizontal */
@@ -202,11 +197,11 @@ não consegui fazer as bolinhas semelhantes ao figma*/
     content: "";
     /* o absolute serve para ele ficar exatamente no lugar escolhido, e o top, left e os demais ajudam a posicionar */
     position: absolute;
-    top: 35px;             
-    left: 110px;
-    right: 110px;
-    height: 1.5px;
-    background: #1E1E1E33;
+    top: 36px;             
+    left: 56px;
+    right: 56px;
+    height: 2px;
+    background: #1E1E1E4D;
 }
 
 .item {
@@ -227,7 +222,7 @@ não consegui fazer as bolinhas semelhantes ao figma*/
     height: 22px;
     /* inclui a borda como parte do tamanho geral */
     box-sizing: border-box;
-    border: 2.5px solid var(--ink);
+    border: 3px solid var(--ink);
     border-radius: 50%;
     /* esconde a linha atrás do círculo */
     background: var(--bg);  
@@ -235,12 +230,12 @@ não consegui fazer as bolinhas semelhantes ao figma*/
 }
 
 .item strong {
-    font-size: 14px;
+    font-size: 15px;
     color: var(--ink);
 }
 
 .item small {
-    font-size: 11px;
+    font-size: 12px;
     color: #666666;
 }
 
