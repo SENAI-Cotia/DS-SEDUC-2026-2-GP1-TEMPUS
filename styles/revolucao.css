@@ -1,0 +1,209 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #34312D;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.opcoes{
+    text-align: right;
+    padding-top: 30px;
+    padding-right: 50px;
+}
+
+.opcoes a{
+    color: #F5E8D7;
+    text-decoration: none;
+    padding: 10px;
+    padding-right: 10px;
+}
+
+a:hover{
+    border: 1px solid white;
+    border-radius: 20px;
+    color: white;
+}
+
+h1{
+    color: #F0E8D8;
+    /* deixar a data maior  */
+    font-family: 'Poppins', sans-serif;
+    font-size-adjust: 2;}
+
+h3{
+    font-size-adjust: 1;
+    color: #D4642A;
+}
+
+h5{
+    color: #989A9C;
+    padding: 5px;
+    padding-bottom: 20px;
+}
+
+.conteudo{
+    margin-top: 30px;
+    margin-left: 60px;
+    text-align: left;
+    color: #F5E8D7;
+    float: left;
+}
+
+img{
+    margin: auto;
+    margin-top: 20px;
+    margin-right: 60px;
+    float: right;
+    width: 330px;
+}
+
+button{
+    background-color: #34312D;
+    border: 2px solid #D4642A;
+    padding: 5px;
+    padding-left: 30px;
+    padding-right: 30px;
+    text-align: center;    
+}
+
+.botao-avancar{
+   margin-bottom: 20px;
+    border-radius: 20px;
+    color: #F5E8D7;
+
+}
+
+.botoes{
+    margin-top: 400px;
+    margin-left: 60px;
+}
+
+.botoes-cima button{
+    margin-bottom: 20px;
+    border-radius: 20px;
+    color: #F5E8D7;
+}
+
+.btn2{
+    margin-left: 10px;
+}
+
+.btn3{
+    margin-left: 10px;
+}
+
+.botoes-meio button{
+    
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.btn5{
+    background-color: #D4642A;
+    color: #34312D;
+}
+
+.btn4{
+    border-color: #D4642A;
+    color: #F5E8D7;
+    margin-right: 10px;
+
+}
+
+.botao-baixo button{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #34312D;
+    color: #F5E8D7;
+}
+
+/* Auxílio de IA (Claude) para criação e Chat GPT para me ajudar a contextualizr cada código (inicialmente 
+usei o hr e fiz alguns blocos com a borda em 100%, mas mesmo com o float, 
+não consegui fazer as bolinhas semelhantes ao figma*/
+
+/* !!!!!EXPLICAÇÃO ACIMA DO COMANDO!!!!! */
+
+/* usado para evitar problemas e declarar as variáveis de cor (--) */
+:root {
+    /* cor de fundo */
+    --bg: #34312D;
+    /* cor principal (texto e borda) */
+    --ink: #F5E8D7;
+}
+
+
+.linhabolinhaempo {
+    /* é relativa porque podemos posicionar qualquer elemento a partir dele */
+    position: relative;
+    /* o flex ajuda a organizar horizontalmente */
+    display: flex;
+    /* ele ajuda a espaçar e distribuir e adicionar cada ano no espaço que foi determinado */
+    justify-content: space-between;
+
+    padding: 24px 32px;
+    /* o var chama a variavel no root (até onde eu consegui entender)*/
+    background: var(--bg);
+    /* esse daiqui serve para fazer os tópicos continuarem na horizontal mesmo que não caibam na tela (aparece um botãozinho p/ arrastar) */
+    overflow-x: auto;
+}
+
+/* a linha horizontal */
+/* o before serve p/ deixar na horizontal sem precisar de um hr */
+.linhabolinhaempo::before {
+    /* elemento visual (texto) */
+    content: "";
+    /* o absolute serve para ele ficar exatamente no lugar escolhido, e o top, left e os demais ajudam a posicionar */
+    position: absolute;
+    top: 36px;             
+    left: 56px;
+    right: 56px;
+    height: 2px;
+    background: #5C5954;
+}
+
+.item {
+    /* fica e manatém acima da linha */
+    position: relative;     
+    display: flex;
+    /* o colum (coluna) deixa os elementos um abaxio do outro*/
+    flex-direction: column;
+    align-items: center;
+    /* gap: definição de espaço */
+    gap: 4px;
+    min-width: 100px;
+    text-align: center;
+}
+
+.bolinha { 
+    width: 22px;
+    height: 22px;
+    /* inclui a borda como parte do tamanho geral */
+    box-sizing: border-box;
+    border: 3px solid var(--ink);
+    border-radius: 50%;
+    /* esconde a linha atrás do círculo */
+    background: var(--bg);  
+    margin-bottom: 6px;
+}
+
+.item strong {
+    font-size: 15px;
+    color: var(--ink);
+}
+
+.item small {
+    font-size: 12px;
+    color: #6d6b66;
+}
+
+/* círculo colorido (item ativo) */
+.item.ativo .bolinha {
+    background: #D4642A;;
+    border-color: #D4642A;
+}
