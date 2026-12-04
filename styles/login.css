@@ -7,7 +7,7 @@ body {
 }
 
 body{
-    background-color: black;
+    background: radial-gradient(circle, #D3B586, black);
 }
 
 .conteudo{
