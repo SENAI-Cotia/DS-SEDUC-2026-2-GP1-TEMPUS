@@ -4,9 +4,9 @@
 }
 
 body {
-    background-color: #0c0b24;
+    background-color: #38284D;
     font-family: Arial, Helvetica, sans-serif;
-    color: #e6e3ff;
+    color: #F1EAF8;
 }
 
 
@@ -17,32 +17,32 @@ body {
 }
 
 .opcoes a {
-    color: #e6e3ff;
+    color: #F1EAF8;
     text-decoration: none;
     padding: 10px;
-    
+
 }
 
 .opcoes a:hover {
-    border: 1px solid #9575ff;
+    border: 1px solid #C5A5F2;
     border-radius: 20px;
-    color: #9575ff;
+    color: #C5A5F2;
 }
 
 
 h1 {
-    color: #e6e3ff;
+    color: #F1EAF8;
     font-family: 'Poppins', sans-serif;
     font-size: 65px;
 }
 
 h3 {
     font-size: 30px;
-    color: #9575ff;
+    color: #C5A5F2;
 }
 
 h5 {
-    color: #9995b5;
+    color: #C8B8D8;
     padding: 5px;
     padding-bottom: 20px;
 }
@@ -51,7 +51,7 @@ h5 {
     margin-top: 30px;
     margin-left: 60px;
     text-align: left;
-    color: #e6e3ff;
+    color: #F1EAF8;
     float: left;
 }
 
@@ -62,8 +62,8 @@ h5 {
 
 
 button {
-    background-color: #0c0b24;
-    border: 2px solid #9575ff;
+    background-color: #38284D;
+    border: 2px solid #C5A5F2;
     padding: 5px 30px;
     text-align: center;
     cursor: pointer;
@@ -77,7 +77,7 @@ button {
 .botoes-cima button {
     margin-bottom: 20px;
     border-radius: 20px;
-    color: #e6e3ff;
+    color: #F1EAF8;
 }
 
 .btn2, .btn3 {
@@ -91,14 +91,15 @@ button {
 }
 
 .btn4 {
-    border-color: #9575ff;
-    color: #9995b5;
+    border-color: #A88ACD;
+    color: #D1C2E0;
     margin-right: 10px;
 }
 
 .btn5 {
-    background-color: #8c85b9;
-    color: #0c0b24;
+    background-color: #C5A5F2;
+    border-color: #C5A5F2;
+    color: #38284D;
 }
 
 .btn5:disabled {
@@ -112,8 +113,9 @@ button {
 .botao-baixo button {
     padding: 10px;
     border-radius: 10px;
-    background-color: #9575ff;
-    color: #0c0b24;
+    background-color: #C5A5F2;
+    border: 2px solid #C5A5F2;
+    color: #38284D;
 }
 
 
@@ -124,7 +126,7 @@ button {
     justify-content: space-between;
 
     padding: 24px 32px;
-    background-color: #0c0b24;
+    background-color: #38284D;
     overflow-x: auto;
 }
 
@@ -135,7 +137,7 @@ button {
     left: 56px;
     right: 56px;
     height: 2px;
-    background-color: #77738c;
+    background-color: #A88ACD;
 }
 
 .item {
@@ -148,31 +150,32 @@ button {
     text-align: center;
 
     text-decoration: none;
-    color: #e6e3ff;
+    color: #F1EAF8;
 }
 
 .bolinha {
     width: 22px;
     height: 22px;
-    border: 3px solid #e6e3ff;
+    box-sizing: border-box;
+    border: 3px solid #F1EAF8;
     border-radius: 50%;
-    background-color: #0c0b24;
+    background-color: #38284D;
     margin-bottom: 6px;
 
 }
 
 .item strong {
     font-size: 15px;
-    color: #e6e3ff;
+    color: #F1EAF8;
 }
 
 .item small {
     font-size: 12px;
-    color: #9995b5;
+    color: #C8B8D8;
 }
 
 
 .item.ativo .bolinha {
-    background-color: #9575ff;
-    border-color: #9575ff;
+    background-color: #C5A5F2;
+    border-color: #C5A5F2;
 }
