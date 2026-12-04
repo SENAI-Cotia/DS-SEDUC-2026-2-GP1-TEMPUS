@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #100F0D;
+    font-family: Arial, sans-serif;
+    color: #EAE7E1;
+}
+
+.voltar {
+    color: #E6D2B5;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+    margin: 20px;
+    padding: 10px 20px;
+    border: 1px solid #C4A476;
+    border-radius: 20px;
+}
+
+.voltar:hover {
+    background-color: #C4A476;
+    color: #100F0D;
+}
+
+header {
+
+    text-align: center;
+    padding: 30px;
+    background-color: #171613;
+    border-bottom: 1px solid #C4A476;
+}
+
+header h1 {
+    color: #E6D2B5;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    letter-spacing: 4px;
+}
+
+section {
+    padding: 35px;
+    margin: 30px auto;
+    width: 85%;
+}
+
+.quem-somos {
+    background-color: #201E1A;
+    border: 1px solid #C4A476;
+    border-radius: 15px;
+    text-align: center;
+}
+
+section h1 {
+    color: #C4A476;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.quem-somos p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #D6CABB;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #C4A476;
+    width: 80%;
+    margin: 30px auto;
+}
+
+.container-viagens {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.viagens {
+    width: 45%;
+    background-color: #27231E;
+    border: 1px solid #C4A476;
+    border-radius: 12px;
+    padding-bottom: 20px;
+}
+
+.viagens img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+
+.viagens h3 {
+    color: #E6D2B5;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: normal;
+    margin: 15px;
+}
+
+.viagens p {
+    color: #D6CABB;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 15px;
+}
+
+.viagens:hover {
+    border: 1px solid #E6D2B5;
+}
+
+.regras {
+    background-color: #201E1A;
+    border: 1px solid #C4A476;
+    border-radius: 15px;
+}
+
+.regras p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #D6CABB;
+}
+
+.regras ul {
+    background-color: #302A22;
+    padding: 25px 45px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.regras li {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.regras h2 {
+    color: #E6D2B5;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: normal;
+    line-height: 1.6;
+    text-align: center;
+    margin: 35px 10px;
+}
+
+.regras p:last-child {
+    color: #C4A476;
+    font-weight: bold;
+    text-align: center;
+    font-size: 13px;
+}
+
+footer {
+    background-color: #171613;
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #C4A476;
+}
+
+footer p {
+    color: #C4A476;
+    font-family: Georgia, serif;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+
+    .container-viagens {
+        flex-direction: column;
+    }
+
+    .viagens {
+        width: 100%;
+    }
+
+    section {
+        width: 85%;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    .regras h2 {
+        font-size: 18px;
+    }
+}
