@@ -4,10 +4,11 @@
 }
 
 body {
-    background-color: #0c0b24;
+    background-color: #38284D;
     font-family: Arial, Helvetica, sans-serif;
-    color: #e6e3ff;
+    color: #F1EAF8;
 }
+
 
 .opcoes {
     text-align: right;
@@ -16,31 +17,32 @@ body {
 }
 
 .opcoes a {
-    color: #e6e3ff;
+    color: #F1EAF8;
     text-decoration: none;
     padding: 10px;
-    padding-right: 10px;
+
 }
 
-a:hover {
-    border: 1px solid #9575ff;
+.opcoes a:hover {
+    border: 1px solid #C5A5F2;
     border-radius: 20px;
-    color: #9575ff;
+    color: #C5A5F2;
 }
+
 
 h1 {
-    color: #e6e3ff;
+    color: #F1EAF8;
     font-family: 'Poppins', sans-serif;
     font-size: 65px;
 }
 
 h3 {
     font-size: 30px;
-    color: #9575ff;
+    color: #C5A5F2;
 }
 
 h5 {
-    color: #9995b5;
+    color: #C8B8D8;
     padding: 5px;
     padding-bottom: 20px;
 }
@@ -49,7 +51,7 @@ h5 {
     margin-top: 30px;
     margin-left: 60px;
     text-align: left;
-    color: #e6e3ff;
+    color: #F1EAF8;
     float: left;
 }
 
@@ -58,21 +60,13 @@ h5 {
     line-height: 1.5;
 }
 
-img {
-    margin: auto;
-    margin-top: 20px;
-    margin-right: 60px;
-    float: right;
-    width: 330px;
-}
 
 button {
-    background-color: #0c0b24;
-    border: 2px solid #9575ff;
-    padding: 5px;
-    padding-left: 30px;
-    padding-right: 30px;
+    background-color: #38284D;
+    border: 2px solid #C5A5F2;
+    padding: 5px 30px;
     text-align: center;
+    cursor: pointer;
 }
 
 .botoes {
@@ -83,50 +77,48 @@ button {
 .botoes-cima button {
     margin-bottom: 20px;
     border-radius: 20px;
-    color: #e6e3ff;
+    color: #F1EAF8;
 }
 
-.btn2 {
-    margin-left: 10px;
-}
-
-.btn3 {
+.btn2, .btn3 {
     margin-left: 10px;
 }
 
 .botoes-meio button {
     margin-bottom: 20px;
     border-radius: 10px;
-    padding: 10px;
-    padding-left: 20px;
-    padding-right: 20px;
-}
-
-.btn5 {
-    background-color: #9575ff;
-    color: #0c0b24;
+    padding: 10px 20px;
 }
 
 .btn4 {
-    border-color: #9575ff;
-    color: #9995b5;
+    border-color: #A88ACD;
+    color: #D1C2E0;
     margin-right: 10px;
+}
+
+.btn5 {
+    background-color: #C5A5F2;
+    border-color: #C5A5F2;
+    color: #38284D;
+}
+
+.btn5:disabled {
+    cursor: not-allowed;
+}
+
+.botoes-meio a {
+    text-decoration: none;
 }
 
 .botao-baixo button {
     padding: 10px;
     border-radius: 10px;
-    background-color: #9575ff;
-    color: #0c0b24;
+    background-color: #C5A5F2;
+    border: 2px solid #C5A5F2;
+    color: #38284D;
 }
 
-/* linha do tempo */
 
-:root {
-    --bg: #0c0b24;
-    --ink: #e6e3ff;
-    --blue: #9575ff;
-}
 
 .linhabolinhaempo {
     position: relative;
@@ -134,7 +126,7 @@ button {
     justify-content: space-between;
 
     padding: 24px 32px;
-    background: var(--bg);
+    background-color: #38284D;
     overflow-x: auto;
 }
 
@@ -145,7 +137,7 @@ button {
     left: 56px;
     right: 56px;
     height: 2px;
-    background: #77738c;
+    background-color: #A88ACD;
 }
 
 .item {
@@ -156,31 +148,34 @@ button {
     gap: 4px;
     min-width: 100px;
     text-align: center;
+
+    text-decoration: none;
+    color: #F1EAF8;
 }
 
 .bolinha {
     width: 22px;
     height: 22px;
     box-sizing: border-box;
-    border: 3px solid var(--ink);
+    border: 3px solid #F1EAF8;
     border-radius: 50%;
-    background: var(--bg);
+    background-color: #38284D;
     margin-bottom: 6px;
+
 }
 
 .item strong {
     font-size: 15px;
-    color: var(--ink);
+    color: #F1EAF8;
 }
 
 .item small {
     font-size: 12px;
-    color: #9995b5;
+    color: #C8B8D8;
 }
 
-/* época atual */
 
 .item.ativo .bolinha {
-    background: var(--blue);
-    border-color: var(--blue);
+    background-color: #C5A5F2;
+    border-color: #C5A5F2;
 }

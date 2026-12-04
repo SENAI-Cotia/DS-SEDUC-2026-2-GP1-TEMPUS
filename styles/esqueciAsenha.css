@@ -4,11 +4,11 @@
 }
 
 body{
-    background: linear-gradient(to right, #640D14, #a31e44 )
+    background: radial-gradient(circle, #b8936c, black);
 }
 
 .conteudo{
-    background-color: #640D14;
+    background-color: black;
     margin: 0 auto;
     margin-top: 10px;
     
@@ -18,7 +18,7 @@ body{
     max-width: 1000px;
     
     border-radius: 10px;
-    border: 3px solid #D8973C;
+    border: 3px solid #b8936c;
 }
 
 .logo{
@@ -35,7 +35,7 @@ body{
 }
 
 .formulario label{
-    color: #FD9BB7;
+    color: #b8936c;
 }
 
 .formulario input{
@@ -56,12 +56,12 @@ body{
     margin-top: 50px;
     margin-left: 300px;
     
-    background-color: #D8973C;
+    background-color: #b8936c;
 }
 
 .entrar-final h1{
     padding: 5px;
-    color: #640D14;
+    color: black;
 }
 
 a{
