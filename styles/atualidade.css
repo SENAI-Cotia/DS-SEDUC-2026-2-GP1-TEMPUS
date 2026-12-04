@@ -7,10 +7,6 @@
 body{
     background-color: #F7F7F5;
     font-family: Arial, Helvetica, sans-serif;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
 }
 
 .opcoes{
@@ -23,13 +19,15 @@ body{
     color: #1E1E1E;
     text-decoration: none;
     padding: 10px;
+    padding-right: 10px;
     border: 1px solid transparent;
     border-radius: 20px;
     transition: 0.2s;
 }
 
 .opcoes a:hover{
-    border-color: #236BFF;
+    border: 1px solid #236BFF;
+    border-radius: 20px;
     color: #236BFF;
 }
 
@@ -37,36 +35,37 @@ body{
     display: flex;
     justify-content: flex-start;
     align-items: flex-start;
-    padding: 30px 60px 0 60px;
+    margin-top: 30px;
+    margin-left: 60px;
+    margin-right: 60px;
 }
 
 .coluna-esquerda{
-    max-width: 600px;
+    max-width: 650px;
+    width: 100%;
 }
 
 h1{
     color: #1E1E1E;
     /* deixar a data maior  */
     font-family: 'Poppins', sans-serif;
-    font-size: 125px;
+    font-size: 128px;
     font-weight: 800;
-    line-height: 1;
+    line-height: 1.05;
     display: inline-block;
-    margin-bottom: 18px;
 }
 
 h3{
-    font-size: 36px;
+    font-size: 37px;
     color: #236BFF;
-    margin-bottom: 5px;
+    margin-top: 4px;
 }
 
 h5{
     color: #666666;
-    font-size: 14px;
-    font-weight: normal;
-    padding-left: 5px;
-    margin-bottom: 20px;
+    font-size: 13.5px;
+    padding: 5px;
+    padding-bottom: 20px;
 }
 
 .conteudo{
@@ -76,15 +75,15 @@ h5{
 
 .conteudo p{
     font-size: 16px;
-    line-height: 1.4;
+    line-height: 1.35;
     margin-bottom: 45px;
-    color: #333333;
+    color: #1E1E1E;
+    max-width: 540px;
 }
 
 .botoes{
     display: flex;
     flex-direction: column;
-    gap: 20px;
 }
 
 .botoes-cima button,
@@ -94,49 +93,50 @@ h5{
     justify-content: center;
     background-color: transparent;
     border: 2px solid #236BFF;
-    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 13.5px;
-    text-decoration: none;
+    cursor: pointer;
     white-space: nowrap;
     transition: 0.2s;
 }
 
 .botoes-cima{
     display: flex;
-    gap: 10px;
     flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
 }
 
 .botoes-cima button{
+    padding: 5px 30px;
     border-radius: 20px;
-    padding: 6px 30px;
     color: #1E1E1E;
 }
 
 .botoes-meio{
     display: flex;
-    gap: 10px;
     flex-wrap: wrap;
+    margin-bottom: 20px;
 }
 
 .botoes-meio .btn{
     border-radius: 10px;
     padding: 10px 20px;
-    font-weight: bold;
 }
 
 .btn4{
-    background-color: transparent;
-    border-color: #236BFF7A;
+    border-color: #236BFF8A;
     color: #9CA3AF;
+    margin-right: 10px;
     font-weight: normal;
 }
 
 .btn5{
-    background-color: transparent;
     border-color: #236BFF;
     color: #1E1E1E;
+    font-weight: bold;
 }
 
 .botao-baixo{
@@ -144,12 +144,11 @@ h5{
 }
 
 .botao-baixo .btn6{
+    padding: 10px;
     border-radius: 10px;
-    padding: 10px 16px;
     background-color: #236BFF;
     border-color: #236BFF;
     color: #FFFFFF;
-    font-weight: normal;
 }
 
 .botoes-cima button:hover,
@@ -188,6 +187,7 @@ não consegui fazer as bolinhas semelhantes ao figma*/
     /* esse daiqui serve para fazer os tópicos continuarem na horizontal mesmo que não caibam na tela (aparece um botãozinho p/ arrastar) */
     overflow-x: auto;
     width: 100%;
+    margin-top: 15px;
 }
 
 /* a linha horizontal */
@@ -197,9 +197,9 @@ não consegui fazer as bolinhas semelhantes ao figma*/
     content: "";
     /* o absolute serve para ele ficar exatamente no lugar escolhido, e o top, left e os demais ajudam a posicionar */
     position: absolute;
-    top: 35px;             
-    left: 75px;
-    right: 75px;
+    top: 36px;             
+    left: 56px;
+    right: 56px;
     height: 2px;
     background: #1E1E1E4D;
 }
