@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #16130f;
+  background-image: url(/styles/img/fundo.png);
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: "Poppins", sans-serif;
+  color: #e5d4b7;
+}
+
+.topo {
+  padding: 15px 100px;
+  text-align: right;
+}
+
+.menu a {
+  display: inline-block;
+  color: #E4D2B5;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border: 2px solid transparent;
+  border-radius: 20px;
+}
+
+.menu a:hover {
+  border: 2px solid #E4D2B5;
+}
+
+.menu .ativo {
+  border: 2px solid #E4D2B5;
+}
+
+/* Cabeçalho da página */
+.cabecalho {
+  text-align: center;
+  margin-bottom: 52px;
+  padding-top: 90px;
+}
+
+.cabecalho h1 {
+  font-size: 60px;
+  font-weight: 800;
+  color: #E4D2B5;
+  margin-bottom: 14px;
+}
+
+.cabecalho p {
+  font-size: clamp(15px, 2vw, 19px);
+  color: #9e9689;
+  line-height: 1.45;
+}
+
+/* Grade de planos */
+.planos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 28px;
+}
+
+.card {
+  border: 1.5px solid #d2b487;
+  border-radius: 28px;
+  padding: 32px 28px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: rgba(22, 19, 15, 0.55);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #e5d4b7;
+}
+
+.classe {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #e5d4b7;
+  letter-spacing: 0.04em;
+  margin-bottom: 8px;
+}
+
+.card h2 {
+  font-size: 26px;
+  font-style: italic;
+  font-weight: 800;
+  color: #d2b487;
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.titulo-destaque {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.titulo-destaque h2 {
+  margin-bottom: 0;
+}
+
+.selo {
+  background-color: #d2b487;
+  color: #16130f;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 5px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+  margin-bottom: 4px;
+}
+
+.preco {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  color: #9e9689;
+  margin-bottom: 18px;
+}
+
+.card hr {
+  border: none;
+  border-top: 1.5px solid #d2b487;
+  margin-bottom: 24px;
+}
+
+.beneficios {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.beneficios li {
+  position: relative;
+  padding-left: 24px;
+  font-size: 15px;
+  color: #e5d4b7;
+}
+
+.beneficios li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #e5d4b7;
+  font-weight: 700;
+}
+
+.botao {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 15px 20px;
+  background-color: #D3B586;
+  color: #16130f;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
