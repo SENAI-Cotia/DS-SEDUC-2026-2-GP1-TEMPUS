@@ -107,6 +107,24 @@ summary {
   color: #e8d9b8;
   margin-top: 0;
 }
+.contact label {
+  display: block; /* Faz o campo ir para a linha de baixo */
+  margin-top: 15px;
+  margin-bottom: 5px;
+ 
+}
+
+/* Campos de digitar */
+.contact input,
+.contact textarea {
+  width: 100%; /* Ocupa a largura toda */
+  box-sizing: border-box; /* Não deixa o campo passar da borda */
+  padding: 10px;
+  background-color: #241c14;
+  border: 1px solid #6e5938;
+  border-radius: 6px;
+  color: #f4ebd9;
+}
 
 /* ===== BOTÃO ===== */
 .btn {
@@ -115,5 +133,6 @@ summary {
   color: #0f0f0f;
   padding: 12px 20px;
   border-radius: 8px;
-  text-decoration: none;       /* tira o sublinhado */
+  text-decoration: none;      /* tira o sublinhado */
+  border: none;                /* tira a borda padrão */
 }
