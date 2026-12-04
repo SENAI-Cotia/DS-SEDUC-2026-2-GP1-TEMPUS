@@ -110,10 +110,22 @@
   </details>
 
     <section class="contact">
-    <h2>Ainda precisa de ajuda?</h2>
-    <p>Nossa equipe responde em até um dia útil.</p>
-    <a class="btn" href="mailto:tempusajuda@tempus.com">Enviar mensagem</a>
-  </section>
+  <h2>Ainda precisa de ajuda?</h2>
+  <p>Preencha os campos abaixo para nos enviar uma mensagem.</p>
+
+    <form>
+    <label>Seu e-mail:</label>
+    <input type="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+    <label>Assunto:</label>
+    <input type="text" name="subject" placeholder="Ex: Dúvida sobre agendamentos" required>
+
+    <label>Mensagem:</label>
+    <textarea name="body" rows="4" placeholder="Escreva sua dúvida..." required></textarea>
+
+    <button  class="btn" type="submit">Enviar mensagem</button>
+  </form>
+</section>
 
    </main> 
 </body>

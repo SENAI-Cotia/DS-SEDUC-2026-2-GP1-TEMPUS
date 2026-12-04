@@ -1,5 +1,4 @@
 body {
-<<<<<<< HEAD
     background-image: url(blob:https://web.whatsapp.com/78c4f0fd-8368-4b45-be1a-b3ef8cc0d4cd);
     background-color: #14110d;     /* cor parecida com a da imagem, aparece enquanto ela carrega */
     background-repeat: no-repeat;
@@ -13,21 +12,6 @@ body {
     max-width: 900px;            /* largura máxima do conteúdo */
     margin: 0 auto;              /* centraliza na tela */
     padding: 40px 20px;          /* espaço nas bordas */
-=======
-background-image: url('/styles/img/img/fundoajuda.jpg');
-  background-color: #14110d;     /* cor parecida com a da imagem, aparece enquanto ela carrega */
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;        /* cobre a tela, cortando só um pouco das bordas */
-  background-attachment: fixed;  /* tamanho da tela, não da página */
-  color: #e8d9b8;              /* texto bege */
-  font-family: Arial, sans-serif;
-  font-size: 18px;
-  line-height: 1.6;            /* espaço entre as linhas */
-  max-width: 900px;            /* largura máxima do conteúdo */
-  margin: 0 auto;              /* centraliza na tela */
-  padding: 40px 20px;          /* espaço nas bordas */
->>>>>>> 3dd93374fd878da73f029217065203ffd9a9759f
 }
 
 .opcoes{
@@ -124,6 +108,24 @@ summary {
   margin-top: 0;
 }
 
+.contact label {
+  display: block; /* Faz o campo ir para a linha de baixo */
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+/* Campos de digitar */
+.contact input,
+.contact textarea {
+  width: 100%; /* Ocupa a largura toda */
+  box-sizing: border-box; /* Não deixa o campo passar da borda */
+  padding: 10px;
+  background-color: #241c14;
+  border: 1px solid #6e5938;
+  border-radius: 6px;
+  color: #f4ebd9;
+}
+
 /* ===== BOTÃO ===== */
 .btn {
   display: inline-block;
@@ -132,4 +134,6 @@ summary {
   padding: 12px 20px;
   border-radius: 8px;
   text-decoration: none;       /* tira o sublinhado */
+  border: none;                 /* tira a borda */
+
 }
