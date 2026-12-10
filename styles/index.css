@@ -1,50 +1,147 @@
-*{
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-    background: radial-gradient(circle, black, black, black, #b8936c);
+body {
+    font-family: "Poppins", sans-serif;
+    background-image: url(../styles/img/fundo.png);
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #6e685f;
+    line-height: 1;
 }
 
-.conteudo{
+header {
+    display: flex;
     align-items: center;
 }
-img{
-    max-width: 1000px;
-    margin-left: 450px;
-    }
 
-h3, h4{
-    color: #b8936c;
+header h1{
+    font-size: 20px;
+    color: #d2b487;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 28px 48px 80px;
+}
+
+.titulo {
+    margin-bottom: 64px;
+}
+
+.titulo h1 {
+    margin-top: 50px;
+    font-size: 60px;
+    font-weight: 400;
+    color: #e5d4b7;
+    margin-bottom: 24px;
+}
+
+.titulo h1 strong {
+    font-weight: 700;
+    color: #d2b487;
+}
+
+.titulo p {
+    max-width: 660px;
+    font-size: 1.15rem;
+    font-weight: 400;
+    line-height: 1.55;
+    color: #6e685f;
+}
+
+.titulo a {
+    color: #e5d4b7;
+}
+
+.pvcag {
+    margin-bottom: 64px;
+}
+
+.pvcag-titulo {
     font-size: 30px;
+    font-weight: 700;
+    color: #d2b487;
+    margin-bottom: 24px;
+}
+
+.cards {
+    display: flex;
+    gap: 24px;
+}
+
+.card {
+    border: 1px solid #8c857b;
+    border-radius: 12px;
+    padding: 20px 22px;
     text-align: center;
+    width: 300px;
 }
 
-h4{
-    padding-top: 10px;
+.card:hover {
+    transform: translateY(-2px);
+  border-color: #d2b487;
 }
 
-button{
-    background-color: #b8936c;
-    color: black;
-    
-    font-size: 30px;
-    width: 400px;
-    height: 70px;
-    border-radius: 20px;
-    border: none;
-
-    padding-bottom: 5px;
-    margin-top: 100px;
-    margin-left: 750px;
+.card h3 {
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 600;
+  color: #e5d4b7;
+  margin-bottom: 10px;
 }
 
-a{
-    text-decoration: none;
-    color: white;
+.card p {
+  font-size: 15px;
+  color: #6e685f;
 }
 
-button:hover{
-    color: white;
+.ppese {
+  text-align: center;
+  margin-top: 20px;
 }
+
+.ppese h2 {
+  font-size: 1.45rem;
+  font-style: italic;
+  font-weight: 700;
+  color: #d2b487;
+  margin-bottom: 4px;
+}
+
+.ppese p {
+  font-size: 1.05rem;
+  color: #6e685f;
+  margin-bottom: 28px;
+}
+
+.botoes {
+  margin-top: 26px;
+}
+
+.botao {
+  display: inline-block;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 14px 24px;
+  border-radius: 6px;
+  margin-right: 10px;
+}
+
+.amarelo {
+  background-color: #D3B586;
+  color: #1F1C17;
+}
+
+.contorno {
+  border: 2px solid #E4D2B5;
+  color: #E4D2B5;
+}
+

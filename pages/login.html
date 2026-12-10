@@ -1,39 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagina Inicial</title>
-    <link rel="stylesheet" href="../styles/login.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/login.css" />
 </head>
 <body>
-      <div class="conteudo">
-        <img class="logo" src="../styles/img/novalogo.png">
-        <br>
-
-        <div class="formulario">
-            <label for="email">E-mail ou ID:</label>
-            <input type="text" id="email" placeholder="Digite seu e-mail ou ID" />
-
-            <label for="senha">Senha:</label>
-            <input type="password" id="senha" placeholder="Digite sua senha">
-
-            <div class="lembrar">
-                <input type="checkbox" id="lembrar" />
-                <label for="lembrar">Lembrar do meu login</label>
-            </div>
-        </div>
-        
-        <h3>Esqueceu a senha?</h3>
-        <h4>Recupere seu login recebendo um código no seu email, <br> <a href="esqueciAsenha.html">clique aqui</a></h4>
-
-        <br>
-        <a href="https://accounts.google.com/o/oauth2/v2/auth">
-            <button class="entrar-google"><img class="google" src="../styles/img/google.png">Entrar com Google</button>
-        </a>
-        <br>
-
-        <button class="entrar-final"><a href="home.html"><h1>Entrar</h1></a></button>
+  <div class="card">
+    <div class="logo">
+      
+      <img src="../styles/img/novalogo.png" alt="Logo Tempus" />
     </div>
+
+    <form action="../pages/home.html">
+      <div class="campo">
+        <label for="login-id">Email ou ID:</label>
+        <input type="text" id="login-id" placeholder="Digite aqui seu email" required />
+      </div>
+
+      <div class="campo">
+        <label for="login-senha">Senha:</label>
+        <input type="password" id="login-senha" placeholder="Digite aqui sua senha" required />
+      </div>
+
+      <div class="lembrar">
+        <input type="checkbox" id="lembrar" />
+        <label for="lembrar">Lembrar do meu login</label>
+       </div>
+
+
+      <div class="opcoes">
+        <a href="../pages/cadastro.html">Cadastre-se</a>
+        <a href="../pages/esqueciAsenha.html">Esqueceu senha?</a>
+      </div>
+
+      <button type="button" class="btn-google">
+        <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google" />
+        <span>Entrar com Google</span>
+      </button>
+
+      <a href="../pages/home.html">
+      <button type="submit" class="btn-principal">ENTRAR</button>
+      </a>
+    </form>
+  </div>
 </body>
 </html>

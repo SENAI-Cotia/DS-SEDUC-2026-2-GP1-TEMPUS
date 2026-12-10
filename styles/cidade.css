@@ -54,14 +54,6 @@ h5 {
     float: left;
 }
 
-img {
-    margin: auto;
-    margin-top: 20px;
-    margin-right: 60px;
-    float: right;
-    width: 330px;
-}
-
 button {
     background-color: #153633;
     border: 2px solid #3AE8A1;
@@ -177,9 +169,10 @@ não consegui fazer as bolinhas semelhantes ao figma*/
     gap: 4px;
     min-width: 100px;
     text-align: center;
+    text-decoration: none;
 }
 
-.bolinha { 
+.bolinha {
     width: 22px;
     height: 22px;
     /* inclui a borda como parte do tamanho geral */

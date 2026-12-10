@@ -1,14 +1,13 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-    background-color: #38284D;
+    background-color: #312142;
     font-family: Arial, Helvetica, sans-serif;
-    color: #F1EAF8;
 }
-
 
 .opcoes {
     text-align: right;
@@ -17,33 +16,33 @@ body {
 }
 
 .opcoes a {
-    color: #F1EAF8;
+    color: #EFEAF6;
     text-decoration: none;
     padding: 10px;
-
+    padding-right: 10px;
 }
 
 .opcoes a:hover {
-    border: 1px solid #C5A5F2;
+    border: 1px solid #C49BF2;
     border-radius: 20px;
-    color: #C5A5F2;
+    color: #C49BF2;
 }
 
-
 h1 {
-    color: #F1EAF8;
+    color: #EFEAF6;
+    /* deixar a data maior  */
     font-family: 'Poppins', sans-serif;
     font-size-adjust: 2;
 }
 
 
 h3 {
-    font-size: 30px;
-    color: #C5A5F2;
+    font-size-adjust: 1;
+    color: #C49BF2;
 }
 
 h5 {
-    color: #C8B8D8;
+    color: #C4B7D6;
     padding: 5px;
     padding-bottom: 20px;
 }
@@ -52,22 +51,25 @@ h5 {
     margin-top: 30px;
     margin-left: 60px;
     text-align: left;
-    color: #F1EAF8;
+    color: #EFEAF6;
     float: left;
 }
 
-.conteudo p {
-    font-size: 14px;
-    line-height: 1.5;
+img {
+    margin: auto;
+    margin-top: 20px;
+    margin-right: 60px;
+    float: right;
+    width: 330px;
 }
 
-
 button {
-    background-color: #38284D;
-    border: 2px solid #C5A5F2;
-    padding: 5px 30px;
+    background-color: #312142;
+    border: 2px solid #C49BF2;
+    padding: 5px;
+    padding-left: 30px;
+    padding-right: 30px;
     text-align: center;
-    cursor: pointer;
 }
 
 .botoes {
@@ -78,105 +80,130 @@ button {
 .botoes-cima button {
     margin-bottom: 20px;
     border-radius: 20px;
-    color: #F1EAF8;
+    color: #EFEAF6;
 }
 
-.btn2, .btn3 {
+.btn2 {
+    margin-left: 10px;
+}
+
+.btn3 {
     margin-left: 10px;
 }
 
 .botoes-meio button {
     margin-bottom: 20px;
     border-radius: 10px;
-    padding: 10px 20px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
 }
 
 .btn4 {
-    border-color: #A88ACD;
-    color: #D1C2E0;
+    border-color: #C49BF2;
+    color: #EFEAF6;
     margin-right: 10px;
 }
 
 .btn5 {
-    background-color: #C5A5F2;
-    border-color: #C5A5F2;
-    color: #38284D;
+    border-color: #c49bf284;
+    color: #efeaf678;
 }
 
-.btn5:disabled {
-    cursor: not-allowed;
-}
-
-.botoes-meio a {
-    text-decoration: none;
+.btn6:hover {
+    background-color: #C49BF2;
+    color: #21152E;
 }
 
 .botao-baixo button {
     padding: 10px;
     border-radius: 10px;
-    background-color: #C5A5F2;
-    border: 2px solid #C5A5F2;
-    color: #38284D;
+    background-color: #312142;
+    color: #EFEAF6;
 }
 
+/* Auxílio de IA (Claude) para criação e Chat GPT para me ajudar a contextualizr cada código (inicialmente 
+usei o hr e fiz alguns blocos com a borda em 100%, mas mesmo com o float, 
+não consegui fazer as bolinhas semelhantes ao figma*/
 
+/* !!!!!EXPLICAÇÃO ACIMA DO COMANDO!!!!! */
+
+/* usado para evitar problemas e declarar as variáveis de cor (--) */
+:root {
+    /* cor de fundo */
+    --bg: #312142;
+    /* cor principal (texto e borda) */
+    --ink: #EFEAF6;
+    /* tópico ativo */
+    --blue: #C49BF2;
+}
 
 .linhabolinhaempo {
+    /* é relativa porque podemos posicionar qualquer elemento a partir dele */
     position: relative;
+    /* o flex ajuda a organizar horizontalmente */
     display: flex;
+    /* ele ajuda a espaçar e distribuir e adicionar cada ano no espaço que foi determinado */
     justify-content: space-between;
 
     padding: 24px 32px;
-    background-color: #38284D;
+    /* o var chama a variavel no root (até onde eu consegui entender)*/
+    background: var(--bg);
+    /* esse daiqui serve para fazer os tópicos continuarem na horizontal mesmo que não caibam na tela (aparece um botãozinho p/ arrastar) */
     overflow-x: auto;
 }
 
+/* a linha horizontal */
+/* o before serve p/ deixar na horizontal sem precisar de um hr */
 .linhabolinhaempo::before {
+    /* elemento visual (texto) */
     content: "";
+    /* o absolute serve para ele ficar exatamente no lugar escolhido, e o top, left e os demais ajudam a posicionar */
     position: absolute;
-    top: 36px;
+    top: 36px;             
     left: 56px;
     right: 56px;
     height: 2px;
-    background-color: #A88ACD;
+    background: #C49BF266;
 }
 
 .item {
-    position: relative;
+    /* fica e manatém acima da linha */
+    position: relative;     
     display: flex;
+    /* o colum (coluna) deixa os elementos um abaxio do outro*/
     flex-direction: column;
     align-items: center;
+    /* gap: definição de espaço */
     gap: 4px;
     min-width: 100px;
     text-align: center;
-
-    text-decoration: none;
-    color: #F1EAF8;
 }
 
-.bolinha {
+.bolinha { 
     width: 22px;
     height: 22px;
+    /* inclui a borda como parte do tamanho geral */
     box-sizing: border-box;
-    border: 3px solid #F1EAF8;
+    border: 3px solid var(--ink);
     border-radius: 50%;
-    background-color: #38284D;
+    /* esconde a linha atrás do círculo */
+    background: var(--bg);  
     margin-bottom: 6px;
-
 }
 
 .item strong {
     font-size: 15px;
-    color: #F1EAF8;
+    color: var(--ink);
 }
 
 .item small {
     font-size: 12px;
-    color: #C8B8D8;
+    color: #EFEAF673;
 }
 
-
+/* círculo colorido (item ativo) */
 .item.ativo .bolinha {
-    background-color: #C5A5F2;
-    border-color: #C5A5F2;
+    background: var(--blue);
+    border-color: var(--blue);
 }

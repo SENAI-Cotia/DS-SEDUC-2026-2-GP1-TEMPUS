@@ -29,6 +29,7 @@ body{
 
 h1{
     color: #F0E8D8;
+    /* deixar a data maior  */
     font-family: 'Poppins', sans-serif;
     font-size-adjust: 2;
 }
@@ -70,7 +71,7 @@ button{
 }
 
 .botao-avancar{
-    margin-bottom: 20px;
+   margin-bottom: 20px;
     border-radius: 20px;
     color: #F5E8D7;
 
@@ -96,6 +97,7 @@ button{
 }
 
 .botoes-meio button{
+    
     margin-bottom: 20px;
     border-radius: 10px;
     padding: 10px;
