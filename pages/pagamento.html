@@ -1,11 +1,92 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Área de Pagamento (Cartão) — Tempus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/pagamento.css" />
 </head>
 <body>
-    
+  <a href="/pages/pacotes.html" class="voltar" title="Voltar"><strong>Voltar</strong></a>
+
+  <main class="container">
+    <header class="titulo">
+      <h1>Área de Pagamento</h1>
+      <p>Conclua o acerto da sua expedição para destravar seu portal de embarque<br />em 2026 e ativar oficialmente seu Passaporte Temporal.</p>
+    </header>
+
+    <section class="card">
+      <h2>ESCOLHA UMA FORMA DE PAGAMENTO</h2>
+
+      <div class="abas">
+        <a href="/pages/pagamento.html" class="aba ativa">CARTÃO</a>
+        <a href="/pages/pagamento-pix.html" class="aba">ÁREA PIX</a>
+      </div>
+
+      <div class="visor-destaque visor-cartao"></div>
+
+      <form>
+        <div class="campo">
+          <label for="num-cartao">Número do cartão:</label>
+          <input type="text" id="num-cartao" placeholder="1234 5678 9101 1213" />
+        </div>
+
+        <div class="campo">
+          <label for="nome-cartao">Nome impresso no cartão:</label>
+          <input type="text" id="nome-cartao" placeholder="EX: MONIQUE" />
+        </div>
+
+        <div class="linha-dupla">
+          <div class="campo">
+            <label for="validade">Validade (MM/AA):</label>
+            <input type="text" id="validade" placeholder="03/32" />
+          </div>
+
+          <div class="campo">
+            <label for="cvv">Código de segurança (CVV):</label>
+            <input type="text" id="cvv" placeholder="123" />
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="card resumo">
+      <h3>RESUMO DA RESERVA</h3>
+      <hr />
+
+      <div class="linha-info">
+        <span>Viajante:</span>
+        <strong>Nome</strong>
+      </div>
+      <div class="linha-info">
+        <span>Destino:</span>
+        <strong>Década</strong>
+      </div>
+      <div class="linha-info">
+        <span>Classe:</span>
+        <strong>Classe escolhida</strong>
+      </div>
+      <div class="linha-info">
+        <span>Embarque:</span>
+        <strong>Data selecionada</strong>
+      </div>
+
+      <hr />
+
+      <div class="linha-valor">
+        <span>Valor do pacote:</span>
+        <span>R$ 00.000</span>
+      </div>
+      <div class="linha-valor">
+        <span>Taxa adicional:</span>
+        <span>R$ 1.500</span>
+      </div>
+
+      <a href="/pages/home.html" class="btn-principal">CONFIRMAR PAGAMENTO E ATIVAR PASSAPORTE</a>
+    </section>
+  </main>
 </body>
 </html>

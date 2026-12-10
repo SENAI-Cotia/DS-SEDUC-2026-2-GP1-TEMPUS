@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #16130f;
+  font-family: "Poppins", sans-serif;
+  color: #e5d4b7;
+  padding: 24px 20px 60px;
+}
+
+.voltar {
+  display: inline-flex;
+  background-color: #d2b487;
+  color: #16130f;
+  text-decoration: none;
+  border-radius: 4px;
+  padding: 4px;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.titulo {
+  text-align: center;
+  margin-top: 24px;
+  margin-bottom: 32px;
+}
+
+.titulo h1 {
+  font-size: 40px;
+  font-weight: 800;
+  color: #E4D2B5;
+  margin-bottom: 1px;
+}
+
+.titulo p {
+  font-size: 13px;
+  color: #9e9689;
+  line-height: 1.5;
+}
+
+.card {
+  border: 1.5px solid #d2b487;
+  border-radius: 24px;
+  padding: 32px 44px 36px;
+  background-color: #16130f;
+  margin-bottom: 28px;
+}
+
+.card h2 {
+  text-align: center;
+  font-size: 17px;
+  font-weight: 700;
+  color: #e5d4b7;
+  margin-bottom: 16px;
+}
+
+.abas {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.aba {
+  padding: 5px 22px;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 5px;
+  text-decoration: none;
+  border: 1px solid #d2b487;
+  color: #e5d4b7;
+  background-color: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.aba.ativa {
+  background-color: #d3b586;
+  color: #16130f;
+}
+
+.visor-destaque {
+  background-color: #f3e7bd;
+  border-radius: 22px;
+  margin: 0 auto 28px;
+}
+
+.visor-cartao {
+  width: 100%;
+  max-width: 380px;
+  height: 215px;
+}
+
+.visor-pix {
+  width: 100%;
+  max-width: 340px;
+  height: 310px;
+}
+
+.campo {
+  margin-bottom: 16px;
+}
+
+.campo label {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: #e5d4b7;
+  margin-bottom: 6px;
+}
+
+.campo input {
+  width: 100%;
+  padding: 13px 16px;
+  background-color: #f3e7bd;
+  border: none;
+  border-radius: 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  color: #7a7365;
+  outline: none;
+}
+
+.campo input::placeholder {
+  color: #9e9682;
+}
+
+.linha-dupla {
+  display: flex;
+  gap: 28px;
+}
+
+.linha-dupla .campo {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.btn-copiar {
+  margin-top: 8px;
+}
+
+/* Secção Resumo da Reserva */
+.resumo h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #e5d4b7;
+  margin-bottom: 14px;
+}
+
+.resumo hr {
+  border: none;
+  border-top: 1px solid #d2b48766;
+  margin: 16px 0;
+}
+
+.linha-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.linha-info span {
+  color: #9e9689;
+}
+
+.linha-info strong {
+  color: #e5d4b7;
+  font-weight: 600;
+}
+
+.linha-valor {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #9e9689;
+  margin-bottom: 6px;
+}
+
+.btn-principal {
+  display: block;
+  width: 100%;
+  padding: 14px 20px;
+  margin-top: 22px;
+  background-color: #d3b586;
+  border: none;
+  border-radius: 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  color: #16130f;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}

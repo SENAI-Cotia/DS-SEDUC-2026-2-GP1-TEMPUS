@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Área de Pagamento (PIX) — Tempus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/pagamento.css" />
+</head>
+<body>
+  <a href="/pages/pacotes.html" class="btn-voltar" title="Voltar">Voltar</a>
+
+  <main class="container">
+    <header class="cabecalho">
+      <h1>ÁREA DE PAGAMENTO</h1>
+      <p>Conclua o acerto da sua expedição para destravar seu portal de embarque<br />em 2026 e ativar oficialmente seu Passaporte Temporal.</p>
+    </header>
+
+    <section class="card">
+      <h2>ESCOLHA UMA FORMA DE PAGAMENTO</h2>
+
+      <div class="abas">
+        <a href="/pages/pagamento.html" class="aba">CARTÃO</a>
+        <a href="/pages/pagamento-pix.html" class="aba ativa">ÁREA PIX</a>
+      </div>
+
+      <div class="visor-destaque visor-pix"></div>
+
+      <div class="campo">
+        <label for="chave-pix">Chave PIX copia e cola:</label>
+        <input type="text" id="chave-pix" value="00020126580014BR.GOV.BCB.PIX0136TEMPUS-CRONOS-2026-PORTA..." readonly />
+      </div>
+
+      <button type="button" class="btn-principal btn-copiar">COPIAR CÓDIGO</button>
+    </section>
+
+    <section class="card resumo">
+      <h3>RESUMO DA RESERVA</h3>
+      <hr />
+
+      <div class="linha-info">
+        <span>Viajante:</span>
+        <strong>Nome</strong>
+      </div>
+      <div class="linha-info">
+        <span>Destino:</span>
+        <strong>Década</strong>
+      </div>
+      <div class="linha-info">
+        <span>Classe:</span>
+        <strong>Classe escolhida</strong>
+      </div>
+      <div class="linha-info">
+        <span>Embarque:</span>
+        <strong>Data selecionada</strong>
+      </div>
+
+      <hr />
+
+      <div class="linha-valor">
+        <span>Valor do pacote:</span>
+        <span>R$ 14.900</span>
+      </div>
+      <div class="linha-valor">
+        <span>Taxa adicional:</span>
+        <span>R$ 1.500</span>
+      </div>
+
+      <a href="/pages/home.html" class="btn-principal">CONFIRMAR PAGAMENTO E ATIVAR PASSAPORTE</a>
+    </section>
+  </main>
+</body>
+</html>

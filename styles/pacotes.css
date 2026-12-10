@@ -26,8 +26,7 @@ body {
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
-  padding: 7px 12px;
-  border: 2px solid transparent;
+  padding: 7px 12px;;
   border-radius: 20px;
 }
 
@@ -39,11 +38,10 @@ body {
   border: 2px solid #E4D2B5;
 }
 
-/* Cabeçalho da página */
 .cabecalho {
   text-align: center;
   margin-bottom: 52px;
-  padding-top: 90px;
+  padding-top: 60px;
 }
 
 .cabecalho h1 {
@@ -54,31 +52,28 @@ body {
 }
 
 .cabecalho p {
-  font-size: clamp(15px, 2vw, 19px);
   color: #9e9689;
   line-height: 1.45;
 }
 
-/* Grade de planos */
 .planos {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  display: flex;
+  justify-content: center;
   gap: 28px;
 }
 
 .card {
-  border: 1.5px solid #d2b487;
-  border-radius: 28px;
-  padding: 32px 28px 28px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  background-color: rgba(22, 19, 15, 0.55);
-  transition: transform 0.2s ease, border-color 0.2s ease;
+    width: 320px;
+    border: 1.5px solid #d2b487;
+    border-radius: 28px;
+    padding: 32px 28px 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: rgba(22, 19, 15, 0.55);
 }
 
 .card:hover {
-  transform: translateY(-4px);
   border-color: #e5d4b7;
 }
 
@@ -87,7 +82,6 @@ body {
   font-size: 13px;
   font-weight: 700;
   color: #e5d4b7;
-  letter-spacing: 0.04em;
   margin-bottom: 8px;
 }
 
@@ -119,20 +113,16 @@ body {
   font-weight: 800;
   padding: 5px 10px;
   border-radius: 6px;
-  white-space: nowrap;
   margin-bottom: 4px;
 }
 
-.preco {
-  font-family: Georgia, "Times New Roman", serif;
+.card p {
   font-size: 30px;
   color: #9e9689;
   margin-bottom: 18px;
 }
 
-.card hr {
-  border: none;
-  border-top: 1.5px solid #d2b487;
+hr {
   margin-bottom: 24px;
 }
 
@@ -151,7 +141,7 @@ body {
   color: #e5d4b7;
 }
 
-.beneficios li::before {
+.beneficios li:before {
   content: "✓";
   position: absolute;
   left: 0;
@@ -171,5 +161,4 @@ body {
   font-weight: 700;
   text-decoration: none;
   border-radius: 6px;
-  transition: background-color 0.2s ease, transform 0.15s ease;
 }
