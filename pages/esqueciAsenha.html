@@ -1,27 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recuperação de senha</title>
-    <link rel="stylesheet" href="../styles/esqueciAsenha.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/esqueciAsenha.css" />
 </head>
 <body>
-      <div class="conteudo">
-        <img class="logo" src="../styles/img/novalogo.png">
-            <br>
-        <div class="formulario">
-            <label for="nome">Nome:</label>
-            <input type="text" id="nome" placeholder="Digite seu nome" />
-
-            <label for="e-mail">E-mail:</label>
-            <input type="text" id="e-mail" placeholder="Digite seu e-mail">
-
-             <label for="codigo">Código:</label>
-            <input type="text" id="codigo" autocomplete="one-time-code" maxlength="4" pattern="[0-9]{4}" placeholder="Digite o código que foi enviado">
-        </div>
-            <br>
-        <button class="entrar-final"><a href="home.html"><h1>Entrar</h1></a></button>
+  <div class="card">
+    <div class="logo">
+      
+      <img src="../styles/img/novalogo.png" alt="Logo Tempus" />
     </div>
+
+    <form action="../pages/home.html">
+        <div class="campo">
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" placeholder="Digite aqui seu nome" required />
+        </div>
+
+      <div class="campo">
+        <label for="login">Email:</label>
+        <input type="text" id="login" placeholder="Digite aqui seu email" required />
+      </div>
+
+      <div class="campo">
+        <label for="login-senha">Senha:</label>
+        <input type="text" id="login-senha" placeholder="Digite aqui seu código" required />
+      </div>
+
+
+      <a href="../pages/home.html">
+      <button type="submit" class="btn-principal">ENTRAR</button>
+      </a>
+    </form>
+  </div>
 </body>
 </html>

@@ -1,69 +1,95 @@
-*{
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-    background: radial-gradient(circle, #b8936c, black);
+body {
+    min-height: 100vh;
+    background-color: #16130f;
+    font-family: "Poppins", sans-serif;
+    color: #e5d4b7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
 }
 
-.conteudo{
-    background-color: black;
-    margin: 0 auto;
-    margin-top: 10px;
-    
-    padding-top: 10px;
-    padding-bottom: 20px;
-    
-    max-width: 1000px;
-    
-    border-radius: 10px;
-    border: 3px solid #b8936c;
+.card {
+    width: 100%;
+    max-width: 440px;
+    border: 1.5px solid #d2b487;
+    border-radius: 26px;
+    padding: 48px 42px 54px;
+    background-color: #16130f;
 }
 
-.logo{
-    width: 500px;
+.logo {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.logo img {
+    width: 150px;
     height: auto;
-    margin-left: 270px;
-    padding-bottom: 10px;
 }
 
-.formulario{
-    margin: 50px;
-    width: 100px;
-    margin-left: 300px;
+.campo {
+    margin-bottom: 16px;
 }
 
-.formulario label{
-    color: #b8936c;
+.campo label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #e5d4b7;
+    margin-bottom: 6px;
 }
 
-.formulario input{
-    padding-left: 10px;
-    width: 400px;
-    height: 50px;
-    border-radius: 10px;
+.campo input {
+    width: 100%;
+    padding: 13px 16px;
+    background-color: #f3e7bd;
     border: none;
-    margin-bottom: 40px;
+    border-radius: 8px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    color: #16130f;
+    outline: none;
 }
 
-.entrar-final{
-    width: 400px;
-    height: 70px;
-    border-radius: 20px;
-    border: none;
-    padding-bottom: 5px;
-    margin-top: 50px;
-    margin-left: 300px;
-    
-    background-color: #b8936c;
+.opcoes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 8px;
+    margin-bottom: 24px;
 }
 
-.entrar-final h1{
-    padding: 5px;
-    color: black;
-}
-
-a{
+.opcoes a {
+    font-size: 12px;
+    color: #e5d4b7;
     text-decoration: none;
+}
+
+.opcoes a:hover {
+    text-decoration: underline;
+}
+
+
+.btn-principal {
+    width: 100%;
+    padding: 14px 20px;
+    background-color: #d3b586;
+    border-radius: 8px;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #16130f;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-principal:hover {
+    background-color: #e2c598;
 }
