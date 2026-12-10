@@ -1,188 +1,179 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body{
-    background-color: #123838;
+body {
+    background-color: #153633;
     font-family: Arial, Helvetica, sans-serif;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
 }
 
-.opcoes{
+.opcoes {
     text-align: right;
     padding-top: 30px;
-    padding-right: 60px;
+    padding-right: 50px;
 }
 
-.opcoes a{
-    color: #E6F4F1;
+.opcoes a {
+    color: #E1ECEA;
     text-decoration: none;
-    padding: 10px 15px;
-    font-weight: bold;
-    border: 1px solid transparent;
+    padding: 10px;
+    padding-right: 10px;
+}
+
+.opcoes a:hover {
+    border: 1px solid #3AE8A1;
     border-radius: 20px;
-    transition: 0.2s;
+    color: #3AE8A1;
 }
 
-.opcoes a:hover{
-    border-color: #38E5A6;
-    color: #38E5A6;
-}
-
-.principal{
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    padding: 20px 80px;
-}
-
-.coluna-esquerda{
-    max-width: 620px;
-}
-
-h1{
-    color: #E6F4F1;
+h1 {
+    color: #E1ECEA;
+    /* deixar a data maior  */
     font-family: 'Poppins', sans-serif;
-    font-size: 96px;
-    font-weight: 800;
-    line-height: 1;
-    display: inline-block;
-    margin-bottom: 10px;
+    font-size-adjust: 2;
 }
 
-h3{
-    font-size: 32px;
-    color: #38E5A6;
-    margin-bottom: 10px;
+h3 {
+    font-size-adjust: 1;
+    color: #3AE8A1;
 }
 
-h5{
-    color: #A2C4C0;
-    font-size: 16px;
-    font-weight: normal;
-    margin-bottom: 20px;
+h5 {
+    color: #9BB8B4;
+    padding: 5px;
+    padding-bottom: 20px;
 }
 
-.conteudo{
+.conteudo {
+    margin-top: 30px;
+    margin-left: 60px;
     text-align: left;
-    color: #E6F4F1;
+    color: #E1ECEA;
+    float: left;
 }
 
-.conteudo p{
-    font-size: 16px;
-    line-height: 1.5;
-    margin-bottom: 35px;
-    color: #D2E8E4;
+img {
+    margin: auto;
+    margin-top: 20px;
+    margin-right: 60px;
+    float: right;
+    width: 330px;
 }
 
-.botoes{
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
+button {
+    background-color: #153633;
+    border: 2px solid #3AE8A1;
+    padding: 5px;
+    padding-left: 30px;
+    padding-right: 30px;
+    text-align: center;
 }
 
-.botoes-cima button,
-.btn{
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background-color: transparent;
-    border: 1.5px solid #38E5A6;
-    cursor: pointer;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 14px;
-    text-decoration: none;
-    white-space: nowrap;
-    transition: 0.2s;
+.botoes {
+    margin-top: 400px;
+    margin-left: 60px;
 }
 
-.botoes-cima{
-    display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-}
-
-.botoes-cima button{
+.botoes-cima button {
+    margin-bottom: 20px;
     border-radius: 20px;
-    padding: 8px 22px;
-    color: #D2E8E4;
+    color: #E1ECEA;
 }
 
-.botoes-meio{
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
+.btn2 {
+    margin-left: 10px;
 }
 
-.botoes-meio .btn{
-    border-radius: 8px;
-    padding: 12px 24px;
-    font-weight: bold;
+.btn3 {
+    margin-left: 10px;
 }
 
-.btn4{
-    color: #E6F4F1;
+.botoes-meio button {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
 }
 
-.btn5{
-    background-color: #38E5A6;
-    color: #0B2626;
+.btn4 {
+    border-color: #3AE8A1;
+    color: #E1ECEA;
+    margin-right: 10px;
 }
 
-.botao-baixo{
-    display: flex;
+.btn5 {
+    background-color: #3AE8A1;
+    color: #0D2321;
 }
 
-.botao-baixo .btn6{
-    border-radius: 8px;
-    padding: 12px 24px;
-    background-color: transparent;
-    color: #E6F4F1;
-    font-weight: bold;
+.btn6:hover {
+    background-color: #3AE8A1;
+    color: #0D2321;
 }
 
-.botoes-cima button:hover,
-.btn:hover{
-    opacity: 0.85;
+.botao-baixo button {
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #153633;
+    color: #E1ECEA;
 }
 
+/* Auxílio de IA (Claude) para criação e Chat GPT para me ajudar a contextualizr cada código (inicialmente 
+usei o hr e fiz alguns blocos com a borda em 100%, mas mesmo com o float, 
+não consegui fazer as bolinhas semelhantes ao figma*/
+
+/* !!!!!EXPLICAÇÃO ACIMA DO COMANDO!!!!! */
+
+/* usado para evitar problemas e declarar as variáveis de cor (--) */
 :root {
-    --bg: #123838;
-    --ink: #E6F4F1;
-    --mint: #38E5A6;
+    /* cor de fundo */
+    --bg: #153633;
+    /* cor principal (texto e borda) */
+    --ink: #E1ECEA;
+    /* tópico ativo */
+    --blue: #3AE8A1;
 }
 
 .linhabolinhaempo {
+    /* é relativa porque podemos posicionar qualquer elemento a partir dele */
     position: relative;
+    /* o flex ajuda a organizar horizontalmente */
     display: flex;
+    /* ele ajuda a espaçar e distribuir e adicionar cada ano no espaço que foi determinado */
     justify-content: space-between;
-    padding: 24px 60px;
+
+    padding: 24px 32px;
+    /* o var chama a variavel no root (até onde eu consegui entender)*/
     background: var(--bg);
-    border-top: 1px solid #E6F4F126;
+    /* esse daiqui serve para fazer os tópicos continuarem na horizontal mesmo que não caibam na tela (aparece um botãozinho p/ arrastar) */
     overflow-x: auto;
-    width: 100%;
 }
 
+/* a linha horizontal */
+/* o before serve p/ deixar na horizontal sem precisar de um hr */
 .linhabolinhaempo::before {
+    /* elemento visual (texto) */
     content: "";
+    /* o absolute serve para ele ficar exatamente no lugar escolhido, e o top, left e os demais ajudam a posicionar */
     position: absolute;
-    top: 35px;             
-    left: 110px;
-    right: 110px;
-    height: 1.5px;
-    background: #E6F4F133;
+    top: 36px;             
+    left: 56px;
+    right: 56px;
+    height: 2px;
+    background: #E1ECEA4D;
 }
 
 .item {
+    /* fica e manatém acima da linha */
     position: relative;     
     display: flex;
+    /* o colum (coluna) deixa os elementos um abaxio do outro*/
     flex-direction: column;
     align-items: center;
+    /* gap: definição de espaço */
     gap: 4px;
     min-width: 100px;
     text-align: center;
@@ -191,24 +182,27 @@ h5{
 .bolinha { 
     width: 22px;
     height: 22px;
+    /* inclui a borda como parte do tamanho geral */
     box-sizing: border-box;
-    border: 2.5px solid var(--ink);
+    border: 3px solid var(--ink);
     border-radius: 50%;
+    /* esconde a linha atrás do círculo */
     background: var(--bg);  
     margin-bottom: 6px;
 }
 
 .item strong {
-    font-size: 14px;
+    font-size: 15px;
     color: var(--ink);
 }
 
 .item small {
-    font-size: 11px;
-    color: #A2C4C0;
+    font-size: 12px;
+    color: #E1ECEA73;
 }
 
+/* círculo colorido (item ativo) */
 .item.ativo .bolinha {
-    background: var(--mint);
-    border-color: var(--mint);
+    background: var(--blue);
+    border-color: var(--blue);
 }

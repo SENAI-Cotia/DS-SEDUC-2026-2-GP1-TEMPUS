@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #26364F;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.opcoes {
+    text-align: right;
+    padding-top: 30px;
+    padding-right: 50px;
+}
+
+.opcoes a {
+    color: #F5E8D7;
+    text-decoration: none;
+    padding: 10px;
+    padding-right: 10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.opcoes a:hover {
+    border: 1px solid #E07A5F;
+    border-radius: 20px;
+    color: #E07A5F;
+}
+
+h1 {
+    color: #F0E8D8;
+    font-family: 'Poppins', sans-serif;
+    font-size-adjust: 2;
+}
+
+h3 {
+    font-size-adjust: 1;
+    color: #E07A5F;
+}
+
+h5 {
+    color: #989A9C;
+    padding: 5px;
+    padding-bottom: 20px;
+}
+
+.conteudo {
+    margin-top: 30px;
+    margin-left: 60px;
+    text-align: left;
+    color: #F5E8D7;
+    float: left;
+}
+
+img {
+    margin: auto;
+    margin-top: 20px;
+    margin-right: 60px;
+    float: right;
+    width: 330px;
+}
+
+button {
+    background-color: #26364F;
+    border: 2px solid #E07A5F;
+    padding: 5px;
+    padding-left: 30px;
+    padding-right: 30px;
+    text-align: center;
+}
+
+.botao-avancar {
+    margin-bottom: 20px;
+    border-radius: 20px;
+    color: #F5E8D7;
+}
+
+.botoes {
+    margin-top: 400px;
+    margin-left: 60px;
+}
+
+.botoes-cima button {
+    margin-bottom: 20px;
+    border-radius: 20px;
+    color: #F5E8D7;
+}
+
+.btn2 {
+    margin-left: 10px;
+}
+
+.btn3 {
+    margin-left: 10px;
+}
+
+.botoes-meio button {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.btn5 {
+    background-color: #E07A5F;
+    color: white;
+}
+
+.btn6:hover {
+    background-color: #E07A5F;
+    color: white;
+}
+
+.btn4 {
+    border-color: #E07A5F;
+    color: #F5E8D7;
+    margin-right: 10px;
+}
+
+.botao-baixo button {
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #273954;
+    color: #F5E8D7;
+}
+
+.linhabolinhaempo {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    padding: 24px 32px;
+    background:  #26364F;
+    overflow-x: auto;
+}
+
+.linhabolinhaempo::before {
+    content: "";
+    position: absolute;
+    top: 36px;             
+    left: 56px;
+    right: 56px;
+    height: 2px;
+    background: #5C5954;
+}
+
+.item {
+    position: relative;     
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    min-width: 100px;
+    text-align: center;
+}
+
+.bolinha { 
+    width: 22px;
+    height: 22px;
+    box-sizing: border-box;
+    border: 3px solid #F5E8D7;
+    border-radius: 50%;
+    background:  #26364F;;  
+    margin-bottom: 6px;
+}
+
+.item strong {
+    font-size: 15px;
+    color: #F5E8D7;
+}
+
+.item small {
+    font-size: 12px;
+    color: #6d6b66;
+}
+
+.item.ativo .bolinha {
+    background: #E07A5F;;
+    border-color: #E07A5F;
+}
