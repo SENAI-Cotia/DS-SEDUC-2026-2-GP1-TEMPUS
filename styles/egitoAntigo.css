@@ -117,11 +117,8 @@ button{
     color: white;
 }
 
-/* Auxílio de IA (Claude) para criação e Chat GPT para me ajudar a contextualizr cada código (inicialmente 
-usei o hr e fiz alguns blocos com a borda em 100%, mas mesmo com o float, 
-não consegui fazer as bolinhas semelhantes ao figma*/
-
-/* !!!!!EXPLICAÇÃO ACIMA DO COMANDO!!!!! */
+/* AUXÍLIO DE PESQUISAS! */
+/* !EXPLICAÇÃO ACIMA DO COMANDO! */
 
 /* usado para evitar problemas e declarar as variáveis de cor (--) */
 :root {
