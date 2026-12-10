@@ -74,7 +74,7 @@ body {
   text-decoration: underline;
 }
 
-.btn-principal {
+.btn-principal  {
   width: 100%;
   padding: 14px 20px;
   background-color: #d3b586;
@@ -85,7 +85,11 @@ body {
   font-weight: 700;
   color: #16130f;
   cursor: pointer;
-  transition: background-color 0.2s ease;
+}
+
+.btn-principal a {
+    text-decoration: none;
+    color: #16130f;
 }
 
 .btn-principal:hover {
