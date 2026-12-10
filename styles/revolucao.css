@@ -21,16 +21,18 @@ body{
     padding-right: 10px;
 }
 
-a:hover{
+.opcoes a:hover{
+    border: 1px solid #D4642A;
     border-radius: 20px;
-    color: white;
+    color: #D4642A;
 }
 
 h1{
     color: #F0E8D8;
     /* deixar a data maior  */
     font-family: 'Poppins', sans-serif;
-    font-size-adjust: 2;}
+    font-size-adjust: 2;
+}
 
 h3{
     font-size-adjust: 1;
@@ -105,14 +107,18 @@ button{
 
 .btn5{
     background-color: #D4642A;
-    color: #34312D;
+    color: white;
+}
+
+.btn6:hover{
+    background-color: #D4642A;
+    color: white;
 }
 
 .btn4{
     border-color: #D4642A;
     color: #F5E8D7;
     margin-right: 10px;
-
 }
 
 .botao-baixo button{
@@ -122,13 +128,6 @@ button{
     color: #F5E8D7;
 }
 
-/* Auxílio de IA (Claude) para criação e Chat GPT para me ajudar a contextualizr cada código (inicialmente 
-usei o hr e fiz alguns blocos com a borda em 100%, mas mesmo com o float, 
-não consegui fazer as bolinhas semelhantes ao figma*/
-
-/* !!!!!EXPLICAÇÃO ACIMA DO COMANDO!!!!! */
-
-/* usado para evitar problemas e declarar as variáveis de cor (--) */
 :root {
     /* cor de fundo */
     --bg: #34312D;
