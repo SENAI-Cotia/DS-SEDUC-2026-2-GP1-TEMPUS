@@ -8,6 +8,14 @@ body{
     font-family: Arial, Helvetica, sans-serif;
 }
 
+img {
+    margin: auto;
+    margin-top: 20px;
+    margin-right: 60px;
+    float: right;
+    width: 330px;
+}
+
 .opcoes{
     text-align: right;
     padding-top: 30px;
