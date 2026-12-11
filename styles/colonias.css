@@ -1,102 +1,97 @@
-*{
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-    background-color: #361812;
+body {
+    background-color: #341D14;
     font-family: Arial, Helvetica, sans-serif;
 }
 
-.opcoes{
+.opcoes {
     text-align: right;
     padding-top: 30px;
     padding-right: 50px;
 }
 
-.opcoes a{
-    color: #F8DFCE;
+.opcoes a {
+    color: #F3DFD3;
     text-decoration: none;
     padding: 10px;
     padding-right: 10px;
 }
 
-.opcoes a:hover{
-    border: 1px solid #F96B3D;
+.opcoes a:hover {
+    border: 1px solid #F16A3D;
     border-radius: 20px;
-    color: #F96B3D;
+    color: #F16A3D;
 }
 
-a{
-    text-decoration: none;
-}
-
-h1{
-    color: #F8DFCE;
-    /* deixar a data maior  */
-    font-family: 'Poppins', sans-serif;
-    font-size-adjust: 2;
-}
-
-h3{
-    font-size-adjust: 1;
-    color: #F96B3D;
-}
-
-h5{
-    color: #C7AD9D;
-    padding: 5px;
-    padding-bottom: 20px;
-}
-
-.conteudo{
-    margin-top: 30px;
-    margin-left: 60px;
-
-    text-align: left;
-    color: #F8DFCE;
-    float: left;
-}
-
-img{
+img {
     margin: auto;
-    margin-top: 95px;
+    margin-top: 20px;
     margin-right: 60px;
     float: right;
     width: 330px;
 }
 
-button{
-    background-color: #361812;
-    border: 2px solid #F96B3D;
-    
+h1 {
+    color: #F3DFD3;
+    /* deixar a data maior  */
+    font-family: 'Poppins', sans-serif;
+    font-size-adjust: 2;
+}
+
+h3 {
+    font-size-adjust: 1;
+    color: #F16A3D;
+}
+
+h5 {
+    color: #C4ACA0;
+    padding: 5px;
+    padding-bottom: 20px;
+}
+
+.conteudo {
+    margin-top: 30px;
+    margin-left: 60px;
+    text-align: left;
+    color: #F3DFD3;
+    float: left;
+}
+
+
+button {
+    background-color: #341D14;
+    border: 2px solid #F16A3D;
     padding: 5px;
     padding-left: 30px;
     padding-right: 30px;
     text-align: center;
-    
 }
-.botoes{
+
+.botoes {
     margin-top: 400px;
     margin-left: 60px;
 }
 
-.botoes-cima button{
+.botoes-cima button {
     margin-bottom: 20px;
     border-radius: 20px;
-    color: #F8DFCE;
+    color: #F3DFD3;
 }
 
-.btn2{
+.btn2 {
     margin-left: 10px;
 }
 
-.btn3{
+.btn3 {
     margin-left: 10px;
 }
 
-.botoes-meio button{
-    
+.botoes-meio button {
     margin-bottom: 20px;
     border-radius: 10px;
     padding: 10px;
@@ -104,24 +99,27 @@ button{
     padding-right: 20px;
 }
 
-.btn5{
-    background-color: #F96B3D;
-    color: #361812;
-}
-
-.btn4{
-    border-color: #f96b3d8a;
-    color: #F8DFCE;
+.btn4 {
+    border-color: #F16A3D;
+    color: #F3DFD3;
     margin-right: 10px;
-
 }
 
-.botao-baixo button{
+.btn5 {
+    background-color: #F16A3D;
+    color: #24120B;
+}
+
+.btn6:hover {
+    background-color: #F16A3D;
+    color: #24120B;
+}
+
+.botao-baixo button {
     padding: 10px;
     border-radius: 10px;
-    background-color: #361812;
-    border: 2px solid #F96B3D;
-    color: #F8DFCE;
+    background-color: #341D14;
+    color: #F3DFD3;
 }
 
 /* Auxílio de IA (Claude) para criação e Chat GPT para me ajudar a contextualizr cada código (inicialmente 
@@ -133,13 +131,12 @@ não consegui fazer as bolinhas semelhantes ao figma*/
 /* usado para evitar problemas e declarar as variáveis de cor (--) */
 :root {
     /* cor de fundo */
-    --bg: #361812;
+    --bg: #341D14;
     /* cor principal (texto e borda) */
-    --ink: #F8DFCE;
+    --ink: #F3DFD3;
     /* tópico ativo */
-    --blue: #F96B3D;
+    --blue: #F16A3D;
 }
-
 
 .linhabolinhaempo {
     /* é relativa porque podemos posicionar qualquer elemento a partir dele */
@@ -167,7 +164,7 @@ não consegui fazer as bolinhas semelhantes ao figma*/
     left: 56px;
     right: 56px;
     height: 2px;
-    background: #f8dfce4d;
+    background: #F3DFD34D;
 }
 
 .item {
@@ -202,7 +199,7 @@ não consegui fazer as bolinhas semelhantes ao figma*/
 
 .item small {
     font-size: 12px;
-    color: #f8dfce73;
+    color: #F3DFD373;
 }
 
 /* círculo colorido (item ativo) */
