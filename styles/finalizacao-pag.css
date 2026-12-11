@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  background-color: #15120E;
+  color: #F3E9C8;
+}
+
+
+/* Centralização do Card */
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  background-color: #181511;
+  border: 1px solid #E5C89B;
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 520px;
+  width: 100%;
+  text-align: center;
+  margin-top: 80px;
+}
+
+/* Círculo Verde com Check */
+.check-circle {
+  width: 65px;
+  height: 65px;
+  background-color: #1E2720;
+  border: 2px solid #E5C89B;
+  color: #7AE582;
+  font-size: 32px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px auto;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  color: #A89F91;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Bilhete Creme */
+.ticket {
+    background-image: url("/styles/img/img/fundotkt.webp");
+background-size: 100% 100%; /* Tira o zoom e encaixa a imagem inteira */
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #181512;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.ticket h3 {
+    margin-left: 40px;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.ticket p {
+    margin-left: 40px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.ticket span {
+  font-size: 12px;
+  color: #5C5346;
+}
+
+.ticket-linha {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+/* Caixa de Resumo */
+.resumo {
+  background-color: #12100D;
+  border-radius: 10px;
+  padding: 18px;
+  text-align: left;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.linha {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.linha span {
+  color: #A89F91;
+}
+
+.aviso {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #2A251E;
+  font-size: 12px;
+  color: #A89F91;
+}
+
+/* Botões */
+.botoes {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn-cheio {
+  background-color: #E5C89B;
+  color: #181512;
+  border: none;
+}
+
+.btn-cheio:hover {
+  background-color: #F3E9C8;
+}
+
+.btn-borda {
+  background-color: transparent;
+  color: #F3E9C8;
+  border: 1px solid #E5C89B;
+}
+
+.btn-borda:hover {
+  background-color: #26211A;
+}
